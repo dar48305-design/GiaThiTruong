@@ -124,7 +124,7 @@ def num_to_vi(n: int) -> str:
         return head + " " + num_to_vi(rem)
     if n < 1_000_000:
         th, rem = divmod(n, 1000)
-        head = num_to_vi(th) + " ngàn"
+        head = num_to_vi(th) + " nghìn"
         if rem == 0:
             return head
         if rem < 10:
@@ -137,29 +137,28 @@ def num_to_vi(n: int) -> str:
     if rem == 0:
         return head
     if rem % 100000 == 0:
-        return head + " " + num_to_vi(rem // 1000) + " ngàn"
+        return head + " " + num_to_vi(rem // 1000) + " nghìn"
     return head + " " + num_to_vi(rem)
 
 
 def vnd_million_spoken(vnd: int | float) -> str:
-    """e.g. 131700000 -> 'một trăm ba mươi mốt triệu bảy trăm ngàn'."""
+    """e.g. 131700000 -> 'một trăm ba mươi mốt triệu bảy trăm nghìn'."""
     val = int(round(vnd / 100_000) * 100_000)
     tr, rem = divmod(val, 1_000_000)
     if rem == 0:
         return f"{num_to_vi(tr)} triệu"
     ng = rem // 1000
-    return f"{num_to_vi(tr)} triệu {num_to_vi(ng)} ngàn"
+    return f"{num_to_vi(tr)} triệu {num_to_vi(ng)} nghìn"
 
 
 def price_range_spoken(raw: str) -> str:
     """Turn '10-11-12.000đ/kg' or '6.900 – 7.100' into natural Vietnamese spoken words."""
     s = str(raw or "")
-    s = re.sub(r"đ\s*/\s*kg|đồng\s*/\s*kg|vnđ\s*/\s*kg", "", s, flags=re.I)
+    s = re.sub(r"(?:vn)?đ\s*/\s*(?:kg|kí|ký)|đồng\s*/\s*(?:kg|kí|ký)", "", s, flags=re.I)
     s = s.replace("–", "-").replace("—", "-").replace("~", "-")
     nums = [n.strip() for n in re.findall(r"\d+(?:\.\d{3})*", s)]
     if not nums:
         return s.strip()
-    # Handle shorthand like 10-11-12.000
     parsed: list[int] = []
     last_has_k = "." in nums[-1] and len(nums[-1].split(".")[-1]) == 3
     for tok in nums:
@@ -178,10 +177,55 @@ def price_range_spoken(raw: str) -> str:
     return f"từ {num_to_vi(lo)} đến {num_to_vi(hi)}"
 
 
+def _int_to_vi_safe(tok: str) -> str:
+    clean = re.sub(r"[.,]", "", tok)
+    if clean.isdigit() and len(clean) <= 10:
+        return num_to_vi(int(clean))
+    return tok
+
+
 def normalize_for_speech(text: str) -> str:
-    """Guarantee spoken output has no acronyms, slashes, dashes, or awkward symbols."""
+    """Guarantee spoken output has natural Vietnamese numbers/prices and no acronyms or symbols."""
     s = str(text or "")
-    # Explicit phonetic replacements (user-requested PNJ -> pi en gi, etc.)
+    # Shorthand or full ranges like "10-11-12.000 đ/kg" or "7.000 – 7.150 đ/kg"
+    s = re.sub(
+        r"(?<![\d.])(\d{1,3}(?:\.\d{3})*(?:\s*[-–—~]\s*\d{1,3}(?:\.\d{3})*)+)\s*(?:vn)?đ(?:ồng)?\s*/\s*(?:kg|kí|ký)",
+        lambda m: f"{price_range_spoken(m.group(1))} đồng một kí",
+        s,
+        flags=re.I,
+    )
+    # Price + unit like "1000 đ/ kí", "1.000đ/kg", "20.000 đồng/kg", "2-3k/kg"
+    s = re.sub(
+        r"(\d+)\s*[-–—~]\s*(\d+)\s*k\s*/\s*(?:kg|kí|ký)",
+        lambda m: f"từ {num_to_vi(int(m.group(1)))} đến {num_to_vi(int(m.group(2)))} nghìn đồng một kí",
+        s,
+        flags=re.I,
+    )
+    s = re.sub(
+        r"(\d+)\s*[-–—~]\s*(\d+)\s*k\b",
+        lambda m: f"từ {num_to_vi(int(m.group(1)))} đến {num_to_vi(int(m.group(2)))} nghìn",
+        s,
+        flags=re.I,
+    )
+    s = re.sub(
+        r"(\d+(?:\.\d{3})*)\s*(?:vn)?đ(?:ồng)?\s*/\s*(?:kg|kí|ký)",
+        lambda m: f"{_int_to_vi_safe(m.group(1))} đồng một kí",
+        s,
+        flags=re.I,
+    )
+    s = re.sub(
+        r"(\d+(?:\.\d{3})*)\s*(?:vn)?đ(?:ồng)?\s*/\s*lượng",
+        lambda m: f"{_int_to_vi_safe(m.group(1))} đồng một lượng",
+        s,
+        flags=re.I,
+    )
+    s = re.sub(
+        r"(\d+(?:\.\d{3})*)\s*đồng\b",
+        lambda m: f"{_int_to_vi_safe(m.group(1))} đồng",
+        s,
+        flags=re.I,
+    )
+
     replacements = [
         (r"\bTP\.\s*HCM\b", "thành phố Hồ Chí Minh"),
         (r"\bĐBSCL\b", "đồng bằng sông Cửu Long"),
@@ -208,9 +252,11 @@ def normalize_for_speech(text: str) -> str:
         (r"\b14K\b", "mười bốn ca"),
         (r"\b10K\b", "mười ca"),
         (r"999\.9|9999", "bốn số chín"),
-        (r"\bđ\s*/\s*kg\b|\bđồng\s*/\s*kg\b", "đồng một ký"),
-        (r"\bđ\s*/\s*lượng\b|\bđồng\s*/\s*lượng\b", "đồng một lượng"),
-        (r"\bkg\b", "ký"),
+        (r"(?:vn)?đ(?:ồng)?\s*/\s*(?:kg|kí|ký)", " đồng một kí "),
+        (r"(?:vn)?đ(?:ồng)?\s*/\s*lượng", " đồng một lượng "),
+        (r"\bkg\b", "kí"),
+        (r"\bký\b", "kí"),
+        (r"\bngàn\b", "nghìn"),
         (r"\bBQ\b", "bình quân"),
         (r"\bXK\b", "xuất khẩu"),
         (r"\bĐVT\b", "đơn vị tính"),
@@ -229,9 +275,9 @@ def normalize_for_speech(text: str) -> str:
     ]
     for pat, rep in replacements:
         s = re.sub(pat, rep, s, flags=re.I)
-    # Remove any leftover thousand separator dots inside numbers
-    s = re.sub(r"(\d)\.(\d{3})(?!\d)", r"\1\2", s)
-    s = re.sub(r"(\d)\.(\d{3})(?!\d)", r"\1\2", s)
+
+    # Convert remaining thousand-separated numbers (e.g. 131.700.000, 7.150) to Vietnamese words
+    s = re.sub(r"\b\d{1,3}(?:\.\d{3})+\b", lambda m: _int_to_vi_safe(m.group(0)), s)
     s = re.sub(r"\s+([,.])", r"\1", s)
     s = re.sub(r"([,.]){2,}", r"\1", s)
     return re.sub(r"\s+", " ", s).strip()
@@ -737,18 +783,18 @@ def build_mien_tay_bulletin(now: dt.datetime, gold: list[dict], dragon: list[dic
     r_mt2 = next((d for d in dragon if d.get("source_id") == "vnfood_dragon" and "Ruột đỏ" in d.get("name", "") and "Miền Tây" in d.get("name", "") and "Loại 2" in d.get("name", "")), None)
     tl_sentences = []
     if w_mt:
-        tl_sentences.append(f"ruột trắng hàng đẹp {price_range_spoken(w_mt['price_text'])} đồng một ký")
+        tl_sentences.append(f"ruột trắng hàng đẹp {price_range_spoken(w_mt['price_text'])} đồng một kí")
     if w_san:
-        tl_sentences.append(f"hàng sàn {price_range_spoken(w_san['price_text'])} đồng")
+        tl_sentences.append(f"hàng sàn {price_range_spoken(w_san['price_text'])} đồng một kí")
     if r_mt:
-        tl_sentences.append(f"ruột đỏ loại một khoảng {price_range_spoken(r_mt['price_text'])} đồng một ký")
+        tl_sentences.append(f"ruột đỏ loại một khoảng {price_range_spoken(r_mt['price_text'])} đồng một kí")
     if r_mt2:
-        tl_sentences.append(f"loại hai khoảng {price_range_spoken(r_mt2['price_text'])} đồng")
+        tl_sentences.append(f"loại hai khoảng {price_range_spoken(r_mt2['price_text'])} đồng một kí")
     if tl_sentences:
         parts.append(
             "Tới giá thanh long thương lái thu mua tại vựa ở miền Tây bữa nay: "
             + ", ".join(tl_sentences)
-            + ". Cô chú lưu ý là giá lái vô tận vườn cân thường thấp hơn tại vựa khoảng hai tới ba ngàn đồng một ký nghen."
+            + ". Cô chú lưu ý là giá lái vô tận vườn cân thường thấp hơn tại vựa khoảng hai tới ba nghìn đồng một kí nghen."
         )
 
     # Rice / Paddy (farm-gate at field)
@@ -757,11 +803,11 @@ def build_mien_tay_bulletin(now: dt.datetime, gold: list[dict], dragon: list[dic
     st25 = next((r for r in rice if r.get("source_id") == "vietnga_rice" and "ST25" in r.get("name", "")), None)
     rice_parts = []
     if om18:
-        rice_parts.append(f"lúa ô em mười tám {price_range_spoken(om18['price_text'])} đồng một ký")
+        rice_parts.append(f"lúa ô em mười tám {price_range_spoken(om18['price_text'])} đồng một kí")
     if om5451:
-        rice_parts.append(f"lúa ô em năm bốn năm một {price_range_spoken(om5451['price_text'])} đồng")
+        rice_parts.append(f"lúa ô em năm bốn năm một {price_range_spoken(om5451['price_text'])} đồng một kí")
     if st25:
-        rice_parts.append(f"lúa thơm ét tê hai lăm lúa tôm {price_range_spoken(st25['price_text'])} đồng một ký")
+        rice_parts.append(f"lúa thơm ét tê hai lăm lúa tôm {price_range_spoken(st25['price_text'])} đồng một kí")
     if rice_parts:
         parts.append(
             "Còn giá lúa tươi thương lái thu mua tại ruộng ở đồng bằng sông Cửu Long bữa nay: "
@@ -777,6 +823,93 @@ def build_mien_tay_bulletin(now: dt.datetime, gold: list[dict], dragon: list[dic
 
     parts.append("Dạ, bản tin bữa nay tới đây là hết rồi. Chúc cô chú với cả nhà mình nhiều sức khỏe và mọi chuyện hanh thông nghen!")
     return normalize_for_speech(" ".join(parts))
+
+
+def fetch_default_cupdien_speech(now: dt.datetime) -> str:
+    """Fetch default Tân An / Khánh Hậu outage summary for unified HoaiMyNeural voice."""
+    url = "https://dar48305-design.github.io/Lichcupdientanan/data.json"
+    try:
+        raw = json.loads(http_get(url, timeout=12, retries=1))
+        src = next((s for s in (raw.get("sources") or []) if s.get("id") == "tan-an"), None)
+        items = (src or {}).get("items") or []
+        today = now.date()
+        upcoming = []
+        for it in items:
+            if "đã thực hiện" in str(it.get("status") or "").lower():
+                continue
+            area = str(it.get("area") or "")
+            wards = it.get("wards") or {}
+            if "khanh-hau" not in wards and "khánh hậu" not in area.lower():
+                continue
+            try:
+                d = dt.date.fromisoformat(str(it.get("date") or ""))
+            except Exception:
+                continue
+            diff = (d - today).days
+            if 0 <= diff <= 5:
+                upcoming.append((diff, d, it))
+        upcoming.sort(key=lambda x: (x[0], str(x[2].get("time") or "")))
+        if not upcoming:
+            return normalize_for_speech("Lịch cúp điện tại Khánh Hậu, năm ngày tới hiện không có lịch cúp điện nào.")
+        lines = []
+        for diff, d, it in upcoming[:4]:
+            when = "hôm nay" if diff == 0 else ("ngày mai" if diff == 1 else f"còn {num_to_vi(diff)} ngày nữa")
+            t = re.findall(r"\d{1,2}:\d{2}", str(it.get("time") or ""))
+            time_txt = f"từ {t[0]} đến {t[1]}" if len(t) >= 2 else (f"lúc {t[0]}" if t else "")
+            area_short = re.sub(r"\s+tỉnh\s+tây\s+ninh.*$", "", str(it.get("area") or ""), flags=re.I)[:110]
+            lines.append(f"{when}, ngày {num_to_vi(d.day)} tháng {num_to_vi(d.month)}, {time_txt}, khu vực {area_short}.")
+        return normalize_for_speech(f"Lịch cúp điện tại Khánh Hậu có {num_to_vi(len(upcoming))} lịch sắp tới. " + " ".join(lines))
+    except Exception as e:
+        print(f"[WARN] cup_dien speech fetch failed: {e}")
+        return ""
+
+
+def build_card_summaries(now: dt.datetime, gold: list[dict], dragon: list[dict], rice: list[dict]) -> dict[str, str]:
+    # Gold
+    gold_parts = []
+    sjc = next((g for g in gold if g.get("source_id") == "mihong" and "SJC" in g.get("name", "")), None)
+    if not sjc:
+        sjc = next((g for g in gold if "SJC" in g.get("name", "") and g.get("unit") == "đ/lượng" and g.get("sell")), None)
+    nhan = next((g for g in gold if g.get("source_id") == "pnj" and "Nhẫn" in g.get("name", "") and g.get("sell")), None)
+    if sjc and sjc.get("buy") and sjc.get("sell"):
+        gold_parts.append(f"Vàng miếng ét gi xi mua vô {vnd_million_spoken(sjc['buy'])}, bán ra {vnd_million_spoken(sjc['sell'])} đồng một lượng.")
+    if nhan and nhan.get("buy") and nhan.get("sell"):
+        gold_parts.append(f"Vàng nhẫn pi en gi mua vô {vnd_million_spoken(nhan['buy'])}, bán ra {vnd_million_spoken(nhan['sell'])} đồng một lượng.")
+    gold_text = normalize_for_speech("Tóm tắt giá vàng bữa nay. " + " ".join(gold_parts)) if gold_parts else ""
+
+    # Dragon fruit
+    tl_parts = []
+    w_mt = next((d for d in dragon if d.get("source_id") == "vnfood_dragon" and "Ruột trắng" in d.get("name", "") and "Miền Tây" in d.get("name", "") and "Đẹp" in d.get("name", "")), None)
+    r_mt = next((d for d in dragon if d.get("source_id") == "vnfood_dragon" and "Ruột đỏ" in d.get("name", "") and "Miền Tây" in d.get("name", "") and "Loại 1" in d.get("name", "")), None)
+    r_la = next((d for d in dragon if d.get("channel") == "vuon" and "Long An" in d.get("name", "") and "Ruột đỏ" in d.get("name", "")), None)
+    if w_mt:
+        tl_parts.append(f"Ruột trắng hàng đẹp tại vựa {price_range_spoken(w_mt['price_text'])} đồng một kí.")
+    if r_mt:
+        tl_parts.append(f"Ruột đỏ loại một tại vựa {price_range_spoken(r_mt['price_text'])} đồng một kí.")
+    if r_la:
+        tl_parts.append(f"Tại vườn Long An cũ, ruột đỏ {price_range_spoken(r_la['price_text'])} đồng một kí.")
+    dragon_text = normalize_for_speech("Tóm tắt giá thanh long thu mua bữa nay. " + " ".join(tl_parts)) if tl_parts else ""
+
+    # Rice
+    rice_parts = []
+    om18 = next((r for r in rice if r.get("source_id") == "vietnga_rice" and r.get("group") == "Lúa tươi tại ruộng" and "OM18" in r.get("name", "")), None)
+    st25 = next((r for r in rice if r.get("source_id") == "vietnga_rice" and "ST25" in r.get("name", "")), None)
+    exp5 = next((r for r in rice if "5% tấm" in r.get("name", "") and r.get("unit") == "USD/tấn"), None)
+    if om18:
+        rice_parts.append(f"Lúa tươi ô em mười tám tại ruộng {price_range_spoken(om18['price_text'])} đồng một kí.")
+    if st25:
+        rice_parts.append(f"Lúa thơm ét tê hai lăm lúa tôm {price_range_spoken(st25['price_text'])} đồng một kí.")
+    if exp5:
+        rice_parts.append(f"Gạo xuất khẩu năm phần trăm tấm {price_range_spoken(exp5['price_text'])} đô la Mỹ một tấn.")
+    rice_text = normalize_for_speech("Tóm tắt giá lúa gạo bữa nay. " + " ".join(rice_parts)) if rice_parts else ""
+
+    cup_dien_text = fetch_default_cupdien_speech(now)
+    return {
+        "gold": gold_text,
+        "dragon_fruit": dragon_text,
+        "rice": rice_text,
+        "cup_dien": cup_dien_text,
+    }
 
 
 def main() -> None:
@@ -819,6 +952,7 @@ def main() -> None:
 
     bulletin_text = build_mien_tay_bulletin(now, gold_items, dragon_items, rice_items)
     quick_summary = build_quick_summary(gold_items, dragon_items, rice_items)
+    card_summaries = build_card_summaries(now, gold_items, dragon_items, rice_items)
 
     payload = {
         "updated_at": now.isoformat(timespec="seconds"),
@@ -827,7 +961,15 @@ def main() -> None:
         "total_items": len(gold_items) + len(dragon_items) + len(rice_items),
         "bulletin_text": bulletin_text,
         "quick_summary": quick_summary,
+        "card_summaries": card_summaries,
         "audio_url": "./audio/bulletin.mp3",
+        "audio_urls": {
+            "bulletin": "./audio/bulletin.mp3",
+            "gold": "./audio/gold.mp3",
+            "dragon_fruit": "./audio/dragon_fruit.mp3",
+            "rice": "./audio/rice.mp3",
+            "cup_dien": "./audio/cup_dien.mp3",
+        },
         "sources": sources_meta,
         "categories": {
             "gold": {
