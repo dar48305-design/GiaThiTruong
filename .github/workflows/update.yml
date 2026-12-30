@@ -1,0 +1,43 @@
+name: Update Market Prices & Audio
+
+on:
+  schedule:
+    # Giờ Việt Nam (UTC+7): 06:20, 11:20, 15:20, 18:20
+    - cron: "20 23,4,8,11 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install TTS dependencies
+        run: python -m pip install --upgrade pip edge-tts gTTS
+
+      - name: Fetch market prices
+        run: python fetch_prices.py
+
+      - name: Generate bulletin MP3
+        run: python generate_audio.py
+
+      - name: Commit & push if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/data.json docs/audio/bulletin.mp3 || true
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+            exit 0
+          fi
+          git commit -m "chore: cập nhật giá thị trường & bản tin audio"
+          git push

@@ -1,0 +1,55 @@
+[
+  {
+    "id": "vang_today",
+    "category": "gold",
+    "name": "vang.today",
+    "url": "https://www.vang.today/",
+    "api_url": "https://www.vang.today/api/prices",
+    "note": "Tổng hợp giá vàng SJC, Nhẫn, DOJI, Bảo Tín, PNJ & thế giới (XAU/USD)."
+  },
+  {
+    "id": "pnj",
+    "category": "gold",
+    "name": "PNJ",
+    "url": "https://www.pnj.com.vn/blog/gia-vang/",
+    "api_url": "https://edge-api.pnj.io/ecom-frontend/v1/get-gold-price?zone=11",
+    "note": "API chính thức của PNJ (quy đổi chuẩn sang đ/lượng)."
+  },
+  {
+    "id": "mihong",
+    "category": "gold",
+    "name": "Mi Hồng",
+    "url": "https://mihong.vn/vi/gia-vang-trong-nuoc",
+    "api_url": "https://api.mihong.vn/v1/gold-prices?market=domestic",
+    "note": "API chính thức của Mi Hồng TP.HCM / miền Nam (quy đổi sang đ/lượng)."
+  },
+  {
+    "id": "bgns_dragon",
+    "category": "dragon_fruit",
+    "name": "Bảng Giá Nông Sản",
+    "url": "https://banggianongsan.com/gia-thanh-long/",
+    "note": "Giá thanh long ruột trắng, ruột đỏ theo loại hàng và vùng."
+  },
+  {
+    "id": "vnb_rice",
+    "category": "rice",
+    "name": "VietnamBiz / Sở NN&MT An Giang",
+    "url": "https://vietnambiz.vn/hang-hoa.htm",
+    "api_url": "https://vietnambiz.vn/rss/hang-hoa.rss",
+    "note": "Tổng hợp giá lúa tươi, gạo nguyên liệu & phụ phẩm ĐBSCL hàng ngày."
+  },
+  {
+    "id": "vfa_rice",
+    "category": "rice",
+    "name": "Hiệp hội Lương thực VN (VFA)",
+    "url": "https://vietfood.org.vn/",
+    "note": "Giá gạo xuất khẩu (USD/tấn) & báo cáo giá lúa gạo nội địa ĐBSCL."
+  },
+  {
+    "id": "bgns_rice",
+    "category": "rice",
+    "name": "Bảng Giá Nông Sản (Lúa gạo)",
+    "url": "https://banggianongsan.com/gia-lua-gao/",
+    "note": "Bảng giá lúa gạo ĐBSCL chi tiết (giữ cache cũ nếu giới hạn 429)."
+  }
+]

@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>GiaThiTruong — Dữ liệu giá cả & bản tin</title>
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; max-width: 720px; margin: 24px auto; padding: 0 16px; line-height: 1.5; color: #162222; background: #f6f8f6; }
+    .card { background: #fff; border-radius: 14px; padding: 16px; margin-bottom: 14px; box-shadow: 0 2px 10px rgba(0,0,0,.06); }
+    h1 { margin: 0 0 6px; font-size: 1.35rem; color: #0f5c5c; }
+    audio { width: 100%; margin-top: 8px; }
+    table { width: 100%; border-collapse: collapse; font-size: .92rem; }
+    th, td { padding: 7px 6px; border-bottom: 1px solid #e6eceb; text-align: left; }
+    .muted { color: #5b6d6d; font-size: .88rem; }
+    .tag { display: inline-block; padding: 2px 8px; border-radius: 99px; font-size: .78rem; background: #e2f0ef; color: #0f5c5c; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>GiaThiTruong</h1>
+    <div id="meta" class="muted">Đang tải dữ liệu…</div>
+    <p id="script" style="margin:10px 0 4px"></p>
+    <audio id="player" controls src="./audio/bulletin.mp3"></audio>
+  </div>
+  <div id="content"></div>
+  <script>
+    fetch("./data.json?t=" + Date.now()).then(r => r.json()).then(d => {
+      document.getElementById("meta").textContent = `Cập nhật: ${d.updated_display} · ${d.total_items} mục giá`;
+      document.getElementById("script").textContent = d.bulletin_text || "";
+      document.getElementById("player").src = "./audio/bulletin.mp3?t=" + Date.now();
+      const wrap = document.getElementById("content");
+      wrap.innerHTML = Object.values(d.categories).map(cat => `
+        <div class="card">
+          <h2 style="margin:0 0 8px;font-size:1.1rem">${cat.title} <span class="tag">${cat.items.length}</span></h2>
+          <table>
+            <thead><tr><th>Mặt hàng</th><th>Giá</th><th>Nguồn</th></tr></thead>
+            <tbody>
+              ${cat.items.map(it => `<tr><td>${it.name}</td><td><strong>${it.price_text}</strong> <span class="muted">${it.unit}</span></td><td><a href="${it.source_url}" target="_blank" rel="noopener">${it.source_name}</a></td></tr>`).join("")}
+            </tbody>
+          </table>
+        </div>
+      `).join("");
+    }).catch(e => {
+      document.getElementById("meta").textContent = "Chưa tải được data.json: " + e;
+    });
+  </script>
+</body>
+</html>
