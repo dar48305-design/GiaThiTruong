@@ -1,11 +1,13 @@
 #!/usr/bin/env python3
-"""Generate MP3 news bulletin audio from docs/data.json using edge-tts (with gTTS fallback)."""
+"""Generate MP3 news bulletin audio from docs/data.json using normalized spoken miền Tây Vietnamese."""
 from __future__ import annotations
 
 import asyncio
 import json
 import sys
 from pathlib import Path
+
+from fetch_prices import normalize_for_speech
 
 ROOT = Path(__file__).resolve().parent
 DATA_PATH = ROOT / "docs" / "data.json"
@@ -33,10 +35,12 @@ def main() -> int:
         print(f"Missing {DATA_PATH}", file=sys.stderr)
         return 1
     data = json.loads(DATA_PATH.read_text(encoding="utf-8"))
-    text = (data.get("bulletin_text") or "").strip()
-    if not text:
+    raw_text = (data.get("bulletin_text") or "").strip()
+    if not raw_text:
         print("Empty bulletin_text", file=sys.stderr)
         return 1
+    text = normalize_for_speech(raw_text)
+    print(f"[TTS TEXT] {text}")
 
     OUT_PATH.parent.mkdir(parents=True, exist_ok=True)
     tmp_path = OUT_PATH.with_suffix(".tmp.mp3")
@@ -61,7 +65,6 @@ def main() -> int:
 
     if tmp_path.exists():
         tmp_path.unlink(missing_ok=True)
-    # Keep existing MP3 if present so CI doesn't break the site
     if OUT_PATH.exists():
         print("[WARN] Kept previous bulletin.mp3")
         return 0

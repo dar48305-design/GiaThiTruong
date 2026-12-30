@@ -24,19 +24,33 @@
     "note": "API chính thức của Mi Hồng TP.HCM / miền Nam (quy đổi sang đ/lượng)."
   },
   {
+    "id": "vnfood_dragon",
+    "category": "dragon_fruit",
+    "name": "VNFood / Thu mua vựa",
+    "url": "https://vnfoodpharmco.com/gia-thanh-long-hom-nay/",
+    "note": "Giá thu mua tại kho/vựa Miền Tây & Bình Thuận (tại vườn thấp hơn 2-3.000đ/kg)."
+  },
+  {
     "id": "bgns_dragon",
     "category": "dragon_fruit",
-    "name": "Bảng Giá Nông Sản",
+    "name": "Bảng Giá Nông Sản (Tại vườn & vựa)",
     "url": "https://banggianongsan.com/gia-thanh-long/",
-    "note": "Giá thanh long ruột trắng, ruột đỏ theo loại hàng và vùng."
+    "note": "Chỉ lấy giá thu mua vựa & giá tại vườn theo vùng (đã lọc bỏ giá chợ)."
+  },
+  {
+    "id": "vietnga_rice",
+    "category": "rice",
+    "name": "VietNga / Lúa tươi tại ruộng",
+    "url": "https://vietnga.vn/gia-lua-gao-hom-nay/",
+    "note": "Giá lúa tươi thương lái thu mua tại ruộng theo giống & tỉnh ĐBSCL."
   },
   {
     "id": "vnb_rice",
     "category": "rice",
-    "name": "VietnamBiz / Sở NN&MT An Giang",
+    "name": "Sở NN&MT An Giang (qua VietnamBiz)",
     "url": "https://vietnambiz.vn/hang-hoa.htm",
     "api_url": "https://vietnambiz.vn/rss/hang-hoa.rss",
-    "note": "Tổng hợp giá lúa tươi, gạo nguyên liệu & phụ phẩm ĐBSCL hàng ngày."
+    "note": "Tổng hợp giá lúa tươi tại ruộng, gạo nguyên liệu & phụ phẩm ĐBSCL."
   },
   {
     "id": "vfa_rice",
