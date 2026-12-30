@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-30T23:38:36+07:00",
-  "updated_display": "23:38 · 30/12/2026",
-  "date": "2026-12-30",
-  "total_items": 164,
-  "bulletin_text": "Dạ, con chào cô chú và cả nhà nghen! Đây là bản tin giá cả buổi tối, ngày ba mươi tháng mười hai năm hai ngàn không trăm hai mươi sáu. Con điểm nhanh mấy tin chính cho cả nhà dễ nắm tình hình bữa nay. Trước hết là giá vàng. Vàng miếng ét gi xi bữa nay mua vô một trăm ba mươi mốt triệu bảy trăm ngàn, bán ra một trăm ba mươi ba triệu hai trăm ngàn đồng một lượng. Còn vàng nhẫn trơn pi en gi thì mua vô một trăm hai mươi lăm triệu, bán ra một trăm hai mươi chín triệu năm trăm ngàn đồng một lượng. Tới giá thanh long thương lái thu mua tại vựa ở miền Tây bữa nay, ruột trắng hàng đẹp từ mười ngàn đến mười hai ngàn đồng một ký, hàng sàn từ tám ngàn đến mười ngàn đồng, ruột đỏ loại một khoảng hai mươi ngàn đồng một ký, loại hai khoảng mười lăm ngàn đồng. Cô chú lưu ý là giá lái vô tận vườn cân thường thấp hơn tại vựa khoảng hai tới ba ngàn đồng một ký nghen. Còn giá lúa tươi thương lái thu mua tại ruộng ở đồng bằng sông Cửu Long bữa nay, lúa ô em mười tám từ bảy ngàn đến bảy ngàn một trăm năm mươi đồng một ký, lúa thơm ét tê hai lăm lúa tôm từ tám ngàn ba trăm đến tám ngàn năm trăm đồng một ký. Giá gạo xuất khẩu năm phần trăm tấm của Việt Nam đang ở mức từ năm trăm hai mươi đến năm trăm ba mươi lăm đô la Mỹ một tấn. Dạ, bản tin bữa nay tới đây là hết rồi. Chúc cô chú với cả nhà mình nhiều sức khỏe và mọi chuyện hanh thông nghen!",
+  "updated_at": "2027-01-02T18:36:28+07:00",
+  "updated_display": "18:36 · 02/01/2027",
+  "date": "2027-01-02",
+  "total_items": 159,
+  "bulletin_text": "Dạ, con chào cô chú và cả nhà nghen! Đây là bản tin giá cả buổi tối, ngày hai tháng một năm hai nghìn không trăm hai mươi bảy. Con điểm nhanh mấy tin chính cho cả nhà dễ nắm tình hình bữa nay. Trước hết là giá vàng. Vàng miếng ét gi xi bữa nay mua vô một trăm ba mươi hai triệu, bán ra một trăm ba mươi ba triệu năm trăm nghìn đồng một lượng. Còn vàng nhẫn trơn pi en gi thì mua vô một trăm hai mươi tám triệu, bán ra một trăm ba mươi hai triệu năm trăm nghìn đồng một lượng. Tới giá thanh long thương lái thu mua tại vựa ở miền Tây bữa nay, ruột trắng hàng đẹp từ mười nghìn đến mười hai nghìn đồng một kí, hàng sàn từ tám nghìn đến mười nghìn đồng một kí, ruột đỏ loại một khoảng hai mươi nghìn đồng một kí, loại hai khoảng mười lăm nghìn đồng một kí. Cô chú lưu ý là giá lái vô tận vườn cân thường thấp hơn tại vựa khoảng hai tới ba nghìn đồng một kí nghen. Còn giá lúa tươi thương lái thu mua tại ruộng ở đồng bằng sông Cửu Long bữa nay, lúa thơm ét tê hai lăm lúa tôm từ tám nghìn ba trăm đến tám nghìn năm trăm đồng một kí. Giá gạo xuất khẩu năm phần trăm tấm của Việt Nam đang ở mức từ năm trăm hai mươi đến năm trăm ba mươi lăm đô la Mỹ một tấn. Dạ, bản tin bữa nay tới đây là hết rồi. Chúc cô chú với cả nhà mình nhiều sức khỏe và mọi chuyện hanh thông nghen!",
   "quick_summary": {
     "gold": {
-      "sjc": "SJC: mua 131.700.000 · bán 133.200.000",
-      "nhan": "Nhẫn PNJ: mua 125.000.000 · bán 129.500.000"
+      "sjc": "SJC: mua 132.000.000 · bán 133.500.000",
+      "nhan": "Nhẫn PNJ: mua 128.000.000 · bán 132.500.000"
     },
     "dragon": {
       "white": "Ruột trắng đẹp (vựa): 10-11-12.000 đ/kg",
@@ -15,12 +15,25 @@
       "note": "Tại vườn Long An cũ: ruột đỏ 20.000 – 30.000 đ/kg"
     },
     "rice": {
-      "main": "Lúa tươi OM18: 7.000 – 7.150 đ/kg",
+      "main": "Lúa Đài Thơm 8: 7.500 – 7.600 đ/kg",
       "st25": "ST25 lúa tôm: 8.300 – 8.500 đ/kg",
       "export": "Gạo XK 5% tấm: 520 – 535 USD/tấn"
     }
   },
+  "card_summaries": {
+    "gold": "Tóm tắt giá vàng bữa nay. Vàng miếng ét gi xi mua vô một trăm ba mươi hai triệu, bán ra một trăm ba mươi ba triệu năm trăm nghìn đồng một lượng. Vàng nhẫn pi en gi mua vô một trăm hai mươi tám triệu, bán ra một trăm ba mươi hai triệu năm trăm nghìn đồng một lượng.",
+    "dragon_fruit": "Tóm tắt giá thanh long thu mua bữa nay. Ruột trắng hàng đẹp tại vựa từ mười nghìn đến mười hai nghìn đồng một kí. Ruột đỏ loại một tại vựa hai mươi nghìn đồng một kí. Tại vườn Long An cũ, ruột đỏ từ hai mươi nghìn đến ba mươi nghìn đồng một kí.",
+    "rice": "Tóm tắt giá lúa gạo bữa nay. Lúa thơm ét tê hai lăm lúa tôm từ tám nghìn ba trăm đến tám nghìn năm trăm đồng một kí. Gạo xuất khẩu năm phần trăm tấm từ năm trăm hai mươi đến năm trăm ba mươi lăm đô la Mỹ một tấn.",
+    "cup_dien": "Lịch cúp điện tại Khánh Hậu, năm ngày tới hiện không có lịch cúp điện nào."
+  },
   "audio_url": "./audio/bulletin.mp3",
+  "audio_urls": {
+    "bulletin": "./audio/bulletin.mp3",
+    "gold": "./audio/gold.mp3",
+    "dragon_fruit": "./audio/dragon_fruit.mp3",
+    "rice": "./audio/rice.mp3",
+    "cup_dien": "./audio/cup_dien.mp3"
+  },
   "sources": [
     {
       "id": "vang_today",
@@ -28,7 +41,7 @@
       "url": "https://www.vang.today/",
       "count": 12,
       "status": "ok",
-      "updated": "2026-12-30 23:30"
+      "updated": "2027-01-02 09:30"
     },
     {
       "id": "pnj",
@@ -36,7 +49,7 @@
       "url": "https://www.pnj.com.vn/blog/gia-vang/",
       "count": 20,
       "status": "ok",
-      "updated": "30/12/2026 18:05:37"
+      "updated": "02/01/2027 12:25:29"
     },
     {
       "id": "mihong",
@@ -44,7 +57,7 @@
       "url": "https://mihong.vn/vi/gia-vang-trong-nuoc",
       "count": 10,
       "status": "ok",
-      "updated": "30/12/2026 15:08"
+      "updated": "02/01/2027 06:54"
     },
     {
       "id": "vnfood_dragon",
@@ -52,48 +65,51 @@
       "url": "https://vnfoodpharmco.com/gia-thanh-long-hom-nay/",
       "count": 15,
       "status": "ok",
-      "updated": "30/12/2026"
+      "updated": "2/01/2027"
     },
     {
       "id": "bgns_dragon",
       "name": "Bảng Giá Nông Sản (Tại vườn & vựa)",
       "url": "https://banggianongsan.com/gia-thanh-long/",
       "count": 16,
-      "status": "ok",
-      "updated": "30/12/2026"
+      "status": "cached",
+      "updated": "02/01/2027",
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "id": "vietnga_rice",
       "name": "VietNga (Lúa tươi tại ruộng)",
       "url": "https://vietnga.vn/gia-lua-gao-hom-nay/",
-      "count": 20,
+      "count": 18,
       "status": "ok",
-      "updated": "30/12/2026"
+      "updated": "31/12/2026"
     },
     {
       "id": "vnb_rice",
       "name": "Sở NN&MT An Giang (qua VietnamBiz)",
-      "url": "https://vietnambiz.vn/gia-lua-gao-hom-nay-3012-van-trong-xu-huong-giam-20261230141610400.htm",
-      "title": "Giá lúa gạo hôm nay 30/12: Vẫn trong xu hướng giảm",
-      "count": 15,
+      "url": "https://vietnambiz.vn/gia-lua-gao-hom-nay-11-gia-gao-the-gioi-bien-dong-trai-chieu-giao-dich-tram-lang-trong-ky-nghi-le-202711153510554.htm",
+      "title": "Giá lúa gạo hôm nay 1/1: Giá gạo thế giới biến động trái chiều, giao dịch trầm lắng trong kỳ nghỉ lễ",
+      "count": 12,
       "status": "ok",
-      "updated": "30/12/2026"
+      "updated": "1/1/2027"
     },
     {
       "id": "vfa_rice",
       "name": "Hiệp hội Lương thực VN (VFA)",
       "url": "https://vietfood.org.vn/",
       "count": 3,
-      "status": "ok",
-      "updated": "30/12/2026"
+      "status": "cached",
+      "updated": "02/01/2027",
+      "error": "HTTP Error 403: Forbidden"
     },
     {
       "id": "bgns_rice",
       "name": "Bảng Giá Nông Sản (Lúa gạo)",
       "url": "https://banggianongsan.com/gia-lua-gao/",
       "count": 53,
-      "status": "ok",
-      "updated": "30/12/2026"
+      "status": "cached",
+      "updated": "02/01/2027",
+      "error": "HTTP Error 403: Forbidden"
     }
   ],
   "categories": {
@@ -102,550 +118,550 @@
       "unit_note": "Quy đổi chuẩn đ/lượng (riêng thế giới USD/oz)",
       "items": [
         {
-          "name": "World Gold (XAU/USD)",
-          "group": "Thế giới",
-          "buy": 3525.47,
-          "sell": 3526.11,
-          "price_text": "3,525.47 / 3,526.11 USD/oz",
-          "unit": "USD/oz",
-          "change": "-11.96",
-          "source_id": "vang_today",
-          "source_name": "vang.today",
-          "source_url": "https://www.vang.today/",
-          "updated": "2026-12-30 23:30"
-        },
-        {
-          "name": "Viettin SJC",
+          "name": "DOJI Jewelry",
           "group": "Trong nước",
-          "buy": 131300000,
-          "sell": 134300000,
-          "price_text": "Mua 131.300.000 · Bán 134.300.000",
-          "unit": "đ/lượng",
-          "change": "+300.000",
-          "source_id": "vang_today",
-          "source_name": "vang.today",
-          "source_url": "https://www.vang.today/",
-          "updated": "2026-12-30 23:30"
-        },
-        {
-          "name": "PNJ 24K",
-          "group": "Trong nước",
-          "buy": 129200000,
-          "sell": 132700000,
-          "price_text": "Mua 129.200.000 · Bán 132.700.000",
-          "unit": "đ/lượng",
-          "change": "+100.000",
-          "source_id": "vang_today",
-          "source_name": "vang.today",
-          "source_url": "https://www.vang.today/",
-          "updated": "2026-12-30 23:30"
-        },
-        {
-          "name": "PNJ Hanoi",
-          "group": "Trong nước",
-          "buy": 129200000,
-          "sell": 133200000,
-          "price_text": "Mua 129.200.000 · Bán 133.200.000",
+          "buy": 129000000,
+          "sell": 133500000,
+          "price_text": "Mua 129.000.000 · Bán 133.500.000",
           "unit": "đ/lượng",
           "change": "",
           "source_id": "vang_today",
           "source_name": "vang.today",
           "source_url": "https://www.vang.today/",
-          "updated": "2026-12-30 23:30"
+          "updated": "2027-01-02 09:30"
         },
         {
-          "name": "Bao Tin SJC",
+          "name": "DOJI Hanoi",
           "group": "Trong nước",
-          "buy": 129200000,
-          "sell": 133200000,
-          "price_text": "Mua 129.200.000 · Bán 133.200.000",
+          "buy": 129100000,
+          "sell": 133100000,
+          "price_text": "Mua 129.100.000 · Bán 133.100.000",
           "unit": "đ/lượng",
-          "change": "+800.000",
+          "change": "",
           "source_id": "vang_today",
           "source_name": "vang.today",
           "source_url": "https://www.vang.today/",
-          "updated": "2026-12-30 23:30"
+          "updated": "2027-01-02 09:30"
         },
         {
-          "name": "Bao Tin 9999",
+          "name": "DOJI HCM",
+          "group": "Trong nước",
+          "buy": 129100000,
+          "sell": 133100000,
+          "price_text": "Mua 129.100.000 · Bán 133.100.000",
+          "unit": "đ/lượng",
+          "change": "",
+          "source_id": "vang_today",
+          "source_name": "vang.today",
+          "source_url": "https://www.vang.today/",
+          "updated": "2027-01-02 09:30"
+        },
+        {
+          "name": "PNJ Hanoi",
           "group": "Trong nước",
           "buy": 129500000,
           "sell": 133500000,
           "price_text": "Mua 129.500.000 · Bán 133.500.000",
           "unit": "đ/lượng",
-          "change": "-700.000",
+          "change": "",
           "source_id": "vang_today",
           "source_name": "vang.today",
           "source_url": "https://www.vang.today/",
-          "updated": "2026-12-30 23:30"
+          "updated": "2027-01-02 09:30"
+        },
+        {
+          "name": "PNJ 24K",
+          "group": "Trong nước",
+          "buy": 129500000,
+          "sell": 133100000,
+          "price_text": "Mua 129.500.000 · Bán 133.100.000",
+          "unit": "đ/lượng",
+          "change": "",
+          "source_id": "vang_today",
+          "source_name": "vang.today",
+          "source_url": "https://www.vang.today/",
+          "updated": "2027-01-02 09:30"
         },
         {
           "name": "SJC Ring",
           "group": "Trong nước",
-          "buy": 129000000,
-          "sell": 133000000,
-          "price_text": "Mua 129.000.000 · Bán 133.000.000",
+          "buy": 129300000,
+          "sell": 133300000,
+          "price_text": "Mua 129.300.000 · Bán 133.300.000",
           "unit": "đ/lượng",
-          "change": "+800.000",
+          "change": "+400.000",
           "source_id": "vang_today",
           "source_name": "vang.today",
           "source_url": "https://www.vang.today/",
-          "updated": "2026-12-30 23:30"
+          "updated": "2027-01-02 09:30"
         },
         {
           "name": "SJC 9999",
           "group": "Trong nước",
-          "buy": 129200000,
-          "sell": 133200000,
-          "price_text": "Mua 129.200.000 · Bán 133.200.000",
+          "buy": 129500000,
+          "sell": 133500000,
+          "price_text": "Mua 129.500.000 · Bán 133.500.000",
           "unit": "đ/lượng",
-          "change": "+800.000",
+          "change": "+400.000",
           "source_id": "vang_today",
           "source_name": "vang.today",
           "source_url": "https://www.vang.today/",
-          "updated": "2026-12-30 23:30"
+          "updated": "2027-01-02 09:30"
+        },
+        {
+          "name": "Bao Tin 9999",
+          "group": "Trong nước",
+          "buy": 129900000,
+          "sell": 133900000,
+          "price_text": "Mua 129.900.000 · Bán 133.900.000",
+          "unit": "đ/lượng",
+          "change": "",
+          "source_id": "vang_today",
+          "source_name": "vang.today",
+          "source_url": "https://www.vang.today/",
+          "updated": "2027-01-02 09:30"
+        },
+        {
+          "name": "Bao Tin SJC",
+          "group": "Trong nước",
+          "buy": 129500000,
+          "sell": 133500000,
+          "price_text": "Mua 129.500.000 · Bán 133.500.000",
+          "unit": "đ/lượng",
+          "change": "+400.000",
+          "source_id": "vang_today",
+          "source_name": "vang.today",
+          "source_url": "https://www.vang.today/",
+          "updated": "2027-01-02 09:30"
+        },
+        {
+          "name": "Viettin SJC",
+          "group": "Trong nước",
+          "buy": 131500000,
+          "sell": 134500000,
+          "price_text": "Mua 131.500.000 · Bán 134.500.000",
+          "unit": "đ/lượng",
+          "change": "",
+          "source_id": "vang_today",
+          "source_name": "vang.today",
+          "source_url": "https://www.vang.today/",
+          "updated": "2027-01-02 09:30"
+        },
+        {
+          "name": "World Gold (XAU/USD)",
+          "group": "Thế giới",
+          "buy": 3575.39,
+          "sell": 3576.03,
+          "price_text": "3,575.39 / 3,576.03 USD/oz",
+          "unit": "USD/oz",
+          "change": "",
+          "source_id": "vang_today",
+          "source_name": "vang.today",
+          "source_url": "https://www.vang.today/",
+          "updated": "2027-01-02 09:30"
         },
         {
           "name": "VN Gold SJC",
           "group": "Trong nước",
-          "buy": 129200000,
-          "sell": 133200000,
-          "price_text": "Mua 129.200.000 · Bán 133.200.000",
-          "unit": "đ/lượng",
-          "change": "+800.000",
-          "source_id": "vang_today",
-          "source_name": "vang.today",
-          "source_url": "https://www.vang.today/",
-          "updated": "2026-12-30 23:30"
-        },
-        {
-          "name": "DOJI HCM",
-          "group": "Trong nước",
-          "buy": 129200000,
-          "sell": 133200000,
-          "price_text": "Mua 129.200.000 · Bán 133.200.000",
-          "unit": "đ/lượng",
-          "change": "+800.000",
-          "source_id": "vang_today",
-          "source_name": "vang.today",
-          "source_url": "https://www.vang.today/",
-          "updated": "2026-12-30 23:30"
-        },
-        {
-          "name": "DOJI Jewelry",
-          "group": "Trong nước",
           "buy": 128500000,
-          "sell": 133000000,
-          "price_text": "Mua 128.500.000 · Bán 133.000.000",
+          "sell": 132500000,
+          "price_text": "Mua 128.500.000 · Bán 132.500.000",
           "unit": "đ/lượng",
-          "change": "-700.000",
+          "change": "",
           "source_id": "vang_today",
           "source_name": "vang.today",
           "source_url": "https://www.vang.today/",
-          "updated": "2026-12-30 23:30"
-        },
-        {
-          "name": "DOJI Hanoi",
-          "group": "Trong nước",
-          "buy": 129200000,
-          "sell": 133200000,
-          "price_text": "Mua 129.200.000 · Bán 133.200.000",
-          "unit": "đ/lượng",
-          "change": "+800.000",
-          "source_id": "vang_today",
-          "source_name": "vang.today",
-          "source_url": "https://www.vang.today/",
-          "updated": "2026-12-30 23:30"
+          "updated": "2027-01-02 09:30"
         },
         {
           "name": "Vàng miếng SJC 999.9",
           "group": "PNJ Miền Nam",
-          "buy": 129200000,
-          "sell": 133200000,
-          "price_text": "Mua 129.200.000 · Bán 133.200.000",
+          "buy": 129100000,
+          "sell": 133100000,
+          "price_text": "Mua 129.100.000 · Bán 133.100.000",
           "unit": "đ/lượng",
           "change": "",
           "source_id": "pnj",
           "source_name": "PNJ",
           "source_url": "https://www.pnj.com.vn/blog/gia-vang/",
-          "updated": "30/12/2026 18:05:37"
+          "updated": "02/01/2027 12:25:29"
         },
         {
           "name": "Nhẫn Trơn PNJ 999.9",
           "group": "PNJ Miền Nam",
-          "buy": 125000000,
-          "sell": 129500000,
-          "price_text": "Mua 125.000.000 · Bán 129.500.000",
+          "buy": 128000000,
+          "sell": 132500000,
+          "price_text": "Mua 128.000.000 · Bán 132.500.000",
           "unit": "đ/lượng",
           "change": "",
           "source_id": "pnj",
           "source_name": "PNJ",
           "source_url": "https://www.pnj.com.vn/blog/gia-vang/",
-          "updated": "30/12/2026 18:05:37"
+          "updated": "02/01/2027 12:25:29"
         },
         {
           "name": "Vàng Kim Bảo 999.9",
           "group": "PNJ Miền Nam",
-          "buy": 125000000,
-          "sell": 129500000,
-          "price_text": "Mua 125.000.000 · Bán 129.500.000",
+          "buy": 128000000,
+          "sell": 132500000,
+          "price_text": "Mua 128.000.000 · Bán 132.500.000",
           "unit": "đ/lượng",
           "change": "",
           "source_id": "pnj",
           "source_name": "PNJ",
           "source_url": "https://www.pnj.com.vn/blog/gia-vang/",
-          "updated": "30/12/2026 18:05:37"
+          "updated": "02/01/2027 12:25:29"
         },
         {
           "name": "Vàng Phúc Lộc Tài 999.9",
           "group": "PNJ Miền Nam",
-          "buy": 125000000,
-          "sell": 129500000,
-          "price_text": "Mua 125.000.000 · Bán 129.500.000",
+          "buy": 128000000,
+          "sell": 132500000,
+          "price_text": "Mua 128.000.000 · Bán 132.500.000",
           "unit": "đ/lượng",
           "change": "",
           "source_id": "pnj",
           "source_name": "PNJ",
           "source_url": "https://www.pnj.com.vn/blog/gia-vang/",
-          "updated": "30/12/2026 18:05:37"
+          "updated": "02/01/2027 12:25:29"
         },
         {
           "name": "Vàng PNJ - Phượng Hoàng",
           "group": "PNJ Miền Nam",
-          "buy": 125000000,
-          "sell": 129500000,
-          "price_text": "Mua 125.000.000 · Bán 129.500.000",
+          "buy": 128000000,
+          "sell": 132500000,
+          "price_text": "Mua 128.000.000 · Bán 132.500.000",
           "unit": "đ/lượng",
           "change": "",
           "source_id": "pnj",
           "source_name": "PNJ",
           "source_url": "https://www.pnj.com.vn/blog/gia-vang/",
-          "updated": "30/12/2026 18:05:37"
+          "updated": "02/01/2027 12:25:29"
         },
         {
           "name": "Vàng nữ trang 999.9",
           "group": "PNJ Miền Nam",
-          "buy": 122500000,
-          "sell": 127000000,
-          "price_text": "Mua 122.500.000 · Bán 127.000.000",
+          "buy": 126000000,
+          "sell": 130500000,
+          "price_text": "Mua 126.000.000 · Bán 130.500.000",
           "unit": "đ/lượng",
           "change": "",
           "source_id": "pnj",
           "source_name": "PNJ",
           "source_url": "https://www.pnj.com.vn/blog/gia-vang/",
-          "updated": "30/12/2026 18:05:37"
+          "updated": "02/01/2027 12:25:29"
         },
         {
           "name": "Vàng nữ trang 999",
           "group": "PNJ Miền Nam",
-          "buy": 122370000,
-          "sell": 126870000,
-          "price_text": "Mua 122.370.000 · Bán 126.870.000",
+          "buy": 125870000,
+          "sell": 130370000,
+          "price_text": "Mua 125.870.000 · Bán 130.370.000",
           "unit": "đ/lượng",
           "change": "",
           "source_id": "pnj",
           "source_name": "PNJ",
           "source_url": "https://www.pnj.com.vn/blog/gia-vang/",
-          "updated": "30/12/2026 18:05:37"
+          "updated": "02/01/2027 12:25:29"
         },
         {
           "name": "Vàng nữ trang 9920",
           "group": "PNJ Miền Nam",
-          "buy": 119780000,
-          "sell": 125980000,
-          "price_text": "Mua 119.780.000 · Bán 125.980.000",
+          "buy": 123260000,
+          "sell": 129460000,
+          "price_text": "Mua 123.260.000 · Bán 129.460.000",
           "unit": "đ/lượng",
           "change": "",
           "source_id": "pnj",
           "source_name": "PNJ",
           "source_url": "https://www.pnj.com.vn/blog/gia-vang/",
-          "updated": "30/12/2026 18:05:37"
+          "updated": "02/01/2027 12:25:29"
         },
         {
           "name": "Vàng nữ trang 99",
           "group": "PNJ Miền Nam",
-          "buy": 119530000,
-          "sell": 125730000,
-          "price_text": "Mua 119.530.000 · Bán 125.730.000",
+          "buy": 123000000,
+          "sell": 129200000,
+          "price_text": "Mua 123.000.000 · Bán 129.200.000",
           "unit": "đ/lượng",
           "change": "",
           "source_id": "pnj",
           "source_name": "PNJ",
           "source_url": "https://www.pnj.com.vn/blog/gia-vang/",
-          "updated": "30/12/2026 18:05:37"
+          "updated": "02/01/2027 12:25:29"
         },
         {
           "name": "Vàng 916 (22K)",
           "group": "PNJ Miền Nam",
-          "buy": 110130000,
-          "sell": 116330000,
-          "price_text": "Mua 110.130.000 · Bán 116.330.000",
+          "buy": 113340000,
+          "sell": 119540000,
+          "price_text": "Mua 113.340.000 · Bán 119.540.000",
           "unit": "đ/lượng",
           "change": "",
           "source_id": "pnj",
           "source_name": "PNJ",
           "source_url": "https://www.pnj.com.vn/blog/gia-vang/",
-          "updated": "30/12/2026 18:05:37"
+          "updated": "02/01/2027 12:25:29"
         },
         {
           "name": "Vàng 750 (18K)",
           "group": "PNJ Miền Nam",
-          "buy": 89050000,
-          "sell": 95250000,
-          "price_text": "Mua 89.050.000 · Bán 95.250.000",
+          "buy": 91680000,
+          "sell": 97880000,
+          "price_text": "Mua 91.680.000 · Bán 97.880.000",
           "unit": "đ/lượng",
           "change": "",
           "source_id": "pnj",
           "source_name": "PNJ",
           "source_url": "https://www.pnj.com.vn/blog/gia-vang/",
-          "updated": "30/12/2026 18:05:37"
+          "updated": "02/01/2027 12:25:29"
         },
         {
           "name": "Vàng 680 (16.3K)",
           "group": "PNJ Miền Nam",
-          "buy": 80160000,
-          "sell": 86360000,
-          "price_text": "Mua 80.160.000 · Bán 86.360.000",
+          "buy": 82540000,
+          "sell": 88740000,
+          "price_text": "Mua 82.540.000 · Bán 88.740.000",
           "unit": "đ/lượng",
           "change": "",
           "source_id": "pnj",
           "source_name": "PNJ",
           "source_url": "https://www.pnj.com.vn/blog/gia-vang/",
-          "updated": "30/12/2026 18:05:37"
+          "updated": "02/01/2027 12:25:29"
         },
         {
           "name": "Vàng 650 (15.6K)",
           "group": "PNJ Miền Nam",
-          "buy": 76350000,
-          "sell": 82550000,
-          "price_text": "Mua 76.350.000 · Bán 82.550.000",
+          "buy": 78630000,
+          "sell": 84830000,
+          "price_text": "Mua 78.630.000 · Bán 84.830.000",
           "unit": "đ/lượng",
           "change": "",
           "source_id": "pnj",
           "source_name": "PNJ",
           "source_url": "https://www.pnj.com.vn/blog/gia-vang/",
-          "updated": "30/12/2026 18:05:37"
+          "updated": "02/01/2027 12:25:29"
         },
         {
           "name": "Vàng 610 (14.6K)",
           "group": "PNJ Miền Nam",
-          "buy": 71270000,
-          "sell": 77470000,
-          "price_text": "Mua 71.270.000 · Bán 77.470.000",
+          "buy": 73410000,
+          "sell": 79610000,
+          "price_text": "Mua 73.410.000 · Bán 79.610.000",
           "unit": "đ/lượng",
           "change": "",
           "source_id": "pnj",
           "source_name": "PNJ",
           "source_url": "https://www.pnj.com.vn/blog/gia-vang/",
-          "updated": "30/12/2026 18:05:37"
+          "updated": "02/01/2027 12:25:29"
         },
         {
           "name": "Vàng 585 (14K)",
           "group": "PNJ Miền Nam",
-          "buy": 68100000,
-          "sell": 74300000,
-          "price_text": "Mua 68.100.000 · Bán 74.300.000",
+          "buy": 70140000,
+          "sell": 76340000,
+          "price_text": "Mua 70.140.000 · Bán 76.340.000",
           "unit": "đ/lượng",
           "change": "",
           "source_id": "pnj",
           "source_name": "PNJ",
           "source_url": "https://www.pnj.com.vn/blog/gia-vang/",
-          "updated": "30/12/2026 18:05:37"
+          "updated": "02/01/2027 12:25:29"
         },
         {
           "name": "Vàng 416 (10K)",
           "group": "PNJ Miền Nam",
-          "buy": 46630000,
-          "sell": 52830000,
-          "price_text": "Mua 46.630.000 · Bán 52.830.000",
+          "buy": 48090000,
+          "sell": 54290000,
+          "price_text": "Mua 48.090.000 · Bán 54.290.000",
           "unit": "đ/lượng",
           "change": "",
           "source_id": "pnj",
           "source_name": "PNJ",
           "source_url": "https://www.pnj.com.vn/blog/gia-vang/",
-          "updated": "30/12/2026 18:05:37"
+          "updated": "02/01/2027 12:25:29"
         },
         {
           "name": "Vàng 375 (9K)",
           "group": "PNJ Miền Nam",
-          "buy": 41430000,
-          "sell": 47630000,
-          "price_text": "Mua 41.430.000 · Bán 47.630.000",
+          "buy": 42740000,
+          "sell": 48940000,
+          "price_text": "Mua 42.740.000 · Bán 48.940.000",
           "unit": "đ/lượng",
           "change": "",
           "source_id": "pnj",
           "source_name": "PNJ",
           "source_url": "https://www.pnj.com.vn/blog/gia-vang/",
-          "updated": "30/12/2026 18:05:37"
+          "updated": "02/01/2027 12:25:29"
         },
         {
           "name": "Vàng 333 (8K)",
           "group": "PNJ Miền Nam",
-          "buy": 36090000,
-          "sell": 42290000,
-          "price_text": "Mua 36.090.000 · Bán 42.290.000",
+          "buy": 37260000,
+          "sell": 43460000,
+          "price_text": "Mua 37.260.000 · Bán 43.460.000",
           "unit": "đ/lượng",
           "change": "",
           "source_id": "pnj",
           "source_name": "PNJ",
           "source_url": "https://www.pnj.com.vn/blog/gia-vang/",
-          "updated": "30/12/2026 18:05:37"
+          "updated": "02/01/2027 12:25:29"
         },
         {
           "name": "Vàng nguyên liệu mua ngoài 99.99",
           "group": "PNJ Miền Nam",
-          "buy": 116500000,
+          "buy": 126000000,
           "sell": null,
-          "price_text": "Mua 116.500.000 · Bán —",
+          "price_text": "Mua 126.000.000 · Bán —",
           "unit": "đ/lượng",
           "change": "",
           "source_id": "pnj",
           "source_name": "PNJ",
           "source_url": "https://www.pnj.com.vn/blog/gia-vang/",
-          "updated": "30/12/2026 18:05:37"
+          "updated": "02/01/2027 12:25:29"
         },
         {
           "name": "Vàng nguyên liệu mua ngoài 99",
           "group": "PNJ Miền Nam",
-          "buy": 113590000,
+          "buy": 123000000,
           "sell": null,
-          "price_text": "Mua 113.590.000 · Bán —",
+          "price_text": "Mua 123.000.000 · Bán —",
           "unit": "đ/lượng",
           "change": "",
           "source_id": "pnj",
           "source_name": "PNJ",
           "source_url": "https://www.pnj.com.vn/blog/gia-vang/",
-          "updated": "30/12/2026 18:05:37"
+          "updated": "02/01/2027 12:25:29"
         },
         {
           "name": "Vàng SJC (Mi Hồng)",
           "group": "Mi Hồng TP.HCM",
-          "buy": 131700000,
-          "sell": 133200000,
-          "price_text": "Mua 131.700.000 · Bán 133.200.000",
+          "buy": 132000000,
+          "sell": 133500000,
+          "price_text": "Mua 132.000.000 · Bán 133.500.000",
           "unit": "đ/lượng",
-          "change": "+800.000",
+          "change": "",
           "source_id": "mihong",
           "source_name": "Mi Hồng",
           "source_url": "https://mihong.vn/vi/gia-vang-trong-nuoc",
-          "updated": "30/12/2026 15:08"
+          "updated": "02/01/2027 06:54"
         },
         {
           "name": "Vàng 999 (Mi Hồng)",
           "group": "Mi Hồng TP.HCM",
-          "buy": 131700000,
-          "sell": 133200000,
-          "price_text": "Mua 131.700.000 · Bán 133.200.000",
+          "buy": 132000000,
+          "sell": 133500000,
+          "price_text": "Mua 132.000.000 · Bán 133.500.000",
           "unit": "đ/lượng",
-          "change": "+800.000",
+          "change": "",
           "source_id": "mihong",
           "source_name": "Mi Hồng",
           "source_url": "https://mihong.vn/vi/gia-vang-trong-nuoc",
-          "updated": "30/12/2026 15:08"
+          "updated": "02/01/2027 06:54"
         },
         {
           "name": "Vàng 985 (Mi Hồng)",
           "group": "Mi Hồng TP.HCM",
-          "buy": 113500000,
-          "sell": 115500000,
-          "price_text": "Mua 113.500.000 · Bán 115.500.000",
+          "buy": 114500000,
+          "sell": 116500000,
+          "price_text": "Mua 114.500.000 · Bán 116.500.000",
           "unit": "đ/lượng",
-          "change": "",
+          "change": "+500.000",
           "source_id": "mihong",
           "source_name": "Mi Hồng",
           "source_url": "https://mihong.vn/vi/gia-vang-trong-nuoc",
-          "updated": "30/12/2026 15:08"
+          "updated": "02/01/2027 06:54"
         },
         {
           "name": "Vàng 980 (Mi Hồng)",
           "group": "Mi Hồng TP.HCM",
-          "buy": 112800000,
-          "sell": 114800000,
-          "price_text": "Mua 112.800.000 · Bán 114.800.000",
+          "buy": 113800000,
+          "sell": 115800000,
+          "price_text": "Mua 113.800.000 · Bán 115.800.000",
           "unit": "đ/lượng",
-          "change": "",
+          "change": "+500.000",
           "source_id": "mihong",
           "source_name": "Mi Hồng",
           "source_url": "https://mihong.vn/vi/gia-vang-trong-nuoc",
-          "updated": "30/12/2026 15:08"
+          "updated": "02/01/2027 06:54"
         },
         {
           "name": "Vàng 950 (Mi Hồng)",
           "group": "Mi Hồng TP.HCM",
-          "buy": 109500000,
+          "buy": 110500000,
           "sell": 0,
-          "price_text": "Mua 109.500.000 · Bán 0",
+          "price_text": "Mua 110.500.000 · Bán 0",
           "unit": "đ/lượng",
           "change": "",
           "source_id": "mihong",
           "source_name": "Mi Hồng",
           "source_url": "https://mihong.vn/vi/gia-vang-trong-nuoc",
-          "updated": "30/12/2026 15:08"
+          "updated": "02/01/2027 06:54"
         },
         {
           "name": "Vàng 750 / 18K (Mi Hồng)",
           "group": "Mi Hồng TP.HCM",
-          "buy": 85500000,
-          "sell": 88500000,
-          "price_text": "Mua 85.500.000 · Bán 88.500.000",
+          "buy": 86000000,
+          "sell": 89000000,
+          "price_text": "Mua 86.000.000 · Bán 89.000.000",
           "unit": "đ/lượng",
-          "change": "",
+          "change": "+500.000",
           "source_id": "mihong",
           "source_name": "Mi Hồng",
           "source_url": "https://mihong.vn/vi/gia-vang-trong-nuoc",
-          "updated": "30/12/2026 15:08"
+          "updated": "02/01/2027 06:54"
         },
         {
           "name": "Vàng 680 (Mi Hồng)",
           "group": "Mi Hồng TP.HCM",
-          "buy": 74000000,
-          "sell": 77000000,
-          "price_text": "Mua 74.000.000 · Bán 77.000.000",
+          "buy": 74500000,
+          "sell": 77500000,
+          "price_text": "Mua 74.500.000 · Bán 77.500.000",
           "unit": "đ/lượng",
-          "change": "",
+          "change": "+500.000",
           "source_id": "mihong",
           "source_name": "Mi Hồng",
           "source_url": "https://mihong.vn/vi/gia-vang-trong-nuoc",
-          "updated": "30/12/2026 15:08"
+          "updated": "02/01/2027 06:54"
         },
         {
           "name": "Vàng 610 / 14K (Mi Hồng)",
           "group": "Mi Hồng TP.HCM",
-          "buy": 71000000,
-          "sell": 74000000,
-          "price_text": "Mua 71.000.000 · Bán 74.000.000",
+          "buy": 71500000,
+          "sell": 74500000,
+          "price_text": "Mua 71.500.000 · Bán 74.500.000",
           "unit": "đ/lượng",
-          "change": "",
+          "change": "+500.000",
           "source_id": "mihong",
           "source_name": "Mi Hồng",
           "source_url": "https://mihong.vn/vi/gia-vang-trong-nuoc",
-          "updated": "30/12/2026 15:08"
+          "updated": "02/01/2027 06:54"
         },
         {
           "name": "Vàng 580 (Mi Hồng)",
           "group": "Mi Hồng TP.HCM",
-          "buy": 65000000,
-          "sell": 68000000,
-          "price_text": "Mua 65.000.000 · Bán 68.000.000",
+          "buy": 65500000,
+          "sell": 68500000,
+          "price_text": "Mua 65.500.000 · Bán 68.500.000",
           "unit": "đ/lượng",
-          "change": "",
+          "change": "+500.000",
           "source_id": "mihong",
           "source_name": "Mi Hồng",
           "source_url": "https://mihong.vn/vi/gia-vang-trong-nuoc",
-          "updated": "30/12/2026 15:08"
+          "updated": "02/01/2027 06:54"
         },
         {
           "name": "Vàng 410 (Mi Hồng)",
           "group": "Mi Hồng TP.HCM",
-          "buy": 39500000,
-          "sell": 42500000,
-          "price_text": "Mua 39.500.000 · Bán 42.500.000",
+          "buy": 40000000,
+          "sell": 43000000,
+          "price_text": "Mua 40.000.000 · Bán 43.000.000",
           "unit": "đ/lượng",
-          "change": "",
+          "change": "+500.000",
           "source_id": "mihong",
           "source_name": "Mi Hồng",
           "source_url": "https://mihong.vn/vi/gia-vang-trong-nuoc",
-          "updated": "30/12/2026 15:08"
+          "updated": "02/01/2027 06:54"
         }
       ]
     },
@@ -664,7 +680,7 @@
           "source_id": "vnfood_dragon",
           "source_name": "VNFood (Thu mua tại vựa)",
           "source_url": "https://vnfoodpharmco.com/gia-thanh-long-hom-nay/",
-          "updated": "30/12/2026"
+          "updated": "2/01/2027"
         },
         {
           "name": "Ruột trắng · Sàn (Bình Thuận)",
@@ -677,7 +693,7 @@
           "source_id": "vnfood_dragon",
           "source_name": "VNFood (Thu mua tại vựa)",
           "source_url": "https://vnfoodpharmco.com/gia-thanh-long-hom-nay/",
-          "updated": "30/12/2026"
+          "updated": "2/01/2027"
         },
         {
           "name": "Ruột trắng · Dạt (Bình Thuận)",
@@ -690,7 +706,7 @@
           "source_id": "vnfood_dragon",
           "source_name": "VNFood (Thu mua tại vựa)",
           "source_url": "https://vnfoodpharmco.com/gia-thanh-long-hom-nay/",
-          "updated": "30/12/2026"
+          "updated": "2/01/2027"
         },
         {
           "name": "Ruột trắng · Đẹp (Miền Tây)",
@@ -703,7 +719,7 @@
           "source_id": "vnfood_dragon",
           "source_name": "VNFood (Thu mua tại vựa)",
           "source_url": "https://vnfoodpharmco.com/gia-thanh-long-hom-nay/",
-          "updated": "30/12/2026"
+          "updated": "2/01/2027"
         },
         {
           "name": "Ruột trắng · Sàn (Miền Tây)",
@@ -716,7 +732,7 @@
           "source_id": "vnfood_dragon",
           "source_name": "VNFood (Thu mua tại vựa)",
           "source_url": "https://vnfoodpharmco.com/gia-thanh-long-hom-nay/",
-          "updated": "30/12/2026"
+          "updated": "2/01/2027"
         },
         {
           "name": "Ruột trắng · Dạt (Miền Tây)",
@@ -729,7 +745,7 @@
           "source_id": "vnfood_dragon",
           "source_name": "VNFood (Thu mua tại vựa)",
           "source_url": "https://vnfoodpharmco.com/gia-thanh-long-hom-nay/",
-          "updated": "30/12/2026"
+          "updated": "2/01/2027"
         },
         {
           "name": "Ruột đỏ · Loại 1 (Bình Thuận)",
@@ -742,7 +758,7 @@
           "source_id": "vnfood_dragon",
           "source_name": "VNFood (Thu mua tại vựa)",
           "source_url": "https://vnfoodpharmco.com/gia-thanh-long-hom-nay/",
-          "updated": "30/12/2026"
+          "updated": "2/01/2027"
         },
         {
           "name": "Ruột đỏ · Loại 2 (Bình Thuận)",
@@ -755,7 +771,7 @@
           "source_id": "vnfood_dragon",
           "source_name": "VNFood (Thu mua tại vựa)",
           "source_url": "https://vnfoodpharmco.com/gia-thanh-long-hom-nay/",
-          "updated": "30/12/2026"
+          "updated": "2/01/2027"
         },
         {
           "name": "Ruột đỏ · Loại 3 (Bình Thuận)",
@@ -768,7 +784,7 @@
           "source_id": "vnfood_dragon",
           "source_name": "VNFood (Thu mua tại vựa)",
           "source_url": "https://vnfoodpharmco.com/gia-thanh-long-hom-nay/",
-          "updated": "30/12/2026"
+          "updated": "2/01/2027"
         },
         {
           "name": "Ruột đỏ · Dạt (Bình Thuận)",
@@ -781,7 +797,7 @@
           "source_id": "vnfood_dragon",
           "source_name": "VNFood (Thu mua tại vựa)",
           "source_url": "https://vnfoodpharmco.com/gia-thanh-long-hom-nay/",
-          "updated": "30/12/2026"
+          "updated": "2/01/2027"
         },
         {
           "name": "Ruột đỏ · Loại 1 (Miền Tây)",
@@ -794,7 +810,7 @@
           "source_id": "vnfood_dragon",
           "source_name": "VNFood (Thu mua tại vựa)",
           "source_url": "https://vnfoodpharmco.com/gia-thanh-long-hom-nay/",
-          "updated": "30/12/2026"
+          "updated": "2/01/2027"
         },
         {
           "name": "Ruột đỏ · Loại 2 (Miền Tây)",
@@ -807,7 +823,7 @@
           "source_id": "vnfood_dragon",
           "source_name": "VNFood (Thu mua tại vựa)",
           "source_url": "https://vnfoodpharmco.com/gia-thanh-long-hom-nay/",
-          "updated": "30/12/2026"
+          "updated": "2/01/2027"
         },
         {
           "name": "Ruột đỏ · Loại 3 (Miền Tây)",
@@ -820,7 +836,7 @@
           "source_id": "vnfood_dragon",
           "source_name": "VNFood (Thu mua tại vựa)",
           "source_url": "https://vnfoodpharmco.com/gia-thanh-long-hom-nay/",
-          "updated": "30/12/2026"
+          "updated": "2/01/2027"
         },
         {
           "name": "Ruột đỏ · Loại 4 (Miền Tây)",
@@ -833,7 +849,7 @@
           "source_id": "vnfood_dragon",
           "source_name": "VNFood (Thu mua tại vựa)",
           "source_url": "https://vnfoodpharmco.com/gia-thanh-long-hom-nay/",
-          "updated": "30/12/2026"
+          "updated": "2/01/2027"
         },
         {
           "name": "Ruột đỏ · Dạt (Miền Tây)",
@@ -846,67 +862,67 @@
           "source_id": "vnfood_dragon",
           "source_name": "VNFood (Thu mua tại vựa)",
           "source_url": "https://vnfoodpharmco.com/gia-thanh-long-hom-nay/",
-          "updated": "30/12/2026"
+          "updated": "2/01/2027"
         },
         {
           "name": "Hàng lớn đẹp to cồ",
           "group": "Ruột trắng (tại vựa)",
-          "price_text": "10.000 - 11.000",
+          "price_text": "11.000 - 12.000",
           "unit": "đ/kg",
-          "change": "▼ -1.000",
+          "change": "",
           "channel": "vua",
           "source_id": "bgns_dragon",
           "source_name": "Bảng Giá Nông Sản (Tại vựa)",
           "source_url": "https://banggianongsan.com/gia-thanh-long/",
-          "updated": "30/12/2026"
+          "updated": "02/01/2027"
         },
         {
           "name": "Mẫu sàn cứng to cồ",
           "group": "Ruột trắng (tại vựa)",
-          "price_text": "10.000 - 11.000",
+          "price_text": "9.000",
           "unit": "đ/kg",
-          "change": "▲ +1.000 ~ +2.000",
+          "change": "",
           "channel": "vua",
           "source_id": "bgns_dragon",
           "source_name": "Bảng Giá Nông Sản (Tại vựa)",
           "source_url": "https://banggianongsan.com/gia-thanh-long/",
-          "updated": "30/12/2026"
+          "updated": "02/01/2027"
         },
         {
           "name": "Tỷ lệ 65-70 cồ mẫu đẹp",
           "group": "Ruột trắng (tại vựa)",
-          "price_text": "10.000 - 11.000",
+          "price_text": "11.000 - 12.000",
           "unit": "đ/kg",
-          "change": "▼ -1.000",
+          "change": "",
           "channel": "vua",
           "source_id": "bgns_dragon",
           "source_name": "Bảng Giá Nông Sản (Tại vựa)",
           "source_url": "https://banggianongsan.com/gia-thanh-long/",
-          "updated": "30/12/2026"
+          "updated": "02/01/2027"
         },
         {
           "name": "Tỷ lệ nhỏ - trung đẹp",
           "group": "Ruột trắng (tại vựa)",
-          "price_text": "8.000 - 9.000",
+          "price_text": "9.000 - 10.000",
           "unit": "đ/kg",
-          "change": "▼ -1.000",
+          "change": "",
           "channel": "vua",
           "source_id": "bgns_dragon",
           "source_name": "Bảng Giá Nông Sản (Tại vựa)",
           "source_url": "https://banggianongsan.com/gia-thanh-long/",
-          "updated": "30/12/2026"
+          "updated": "02/01/2027"
         },
         {
           "name": "Hàng sàn, xấu",
           "group": "Ruột trắng (tại vựa)",
-          "price_text": "7.000 - 9.000",
+          "price_text": "8.000",
           "unit": "đ/kg",
-          "change": "▼ -1.000 ~ +1.000",
+          "change": "",
           "channel": "vua",
           "source_id": "bgns_dragon",
           "source_name": "Bảng Giá Nông Sản (Tại vựa)",
           "source_url": "https://banggianongsan.com/gia-thanh-long/",
-          "updated": "30/12/2026"
+          "updated": "02/01/2027"
         },
         {
           "name": "Loại 2",
@@ -918,7 +934,7 @@
           "source_id": "bgns_dragon",
           "source_name": "Bảng Giá Nông Sản (Tại vựa)",
           "source_url": "https://banggianongsan.com/gia-thanh-long/",
-          "updated": "30/12/2026"
+          "updated": "02/01/2027"
         },
         {
           "name": "Loại 3",
@@ -930,7 +946,7 @@
           "source_id": "bgns_dragon",
           "source_name": "Bảng Giá Nông Sản (Tại vựa)",
           "source_url": "https://banggianongsan.com/gia-thanh-long/",
-          "updated": "30/12/2026"
+          "updated": "02/01/2027"
         },
         {
           "name": "Loại 4",
@@ -942,7 +958,7 @@
           "source_id": "bgns_dragon",
           "source_name": "Bảng Giá Nông Sản (Tại vựa)",
           "source_url": "https://banggianongsan.com/gia-thanh-long/",
-          "updated": "30/12/2026"
+          "updated": "02/01/2027"
         },
         {
           "name": "Dạt",
@@ -954,7 +970,7 @@
           "source_id": "bgns_dragon",
           "source_name": "Bảng Giá Nông Sản (Tại vựa)",
           "source_url": "https://banggianongsan.com/gia-thanh-long/",
-          "updated": "30/12/2026"
+          "updated": "02/01/2027"
         },
         {
           "name": "Hàng làm nước ép",
@@ -966,7 +982,7 @@
           "source_id": "bgns_dragon",
           "source_name": "Bảng Giá Nông Sản (Tại vựa)",
           "source_url": "https://banggianongsan.com/gia-thanh-long/",
-          "updated": "30/12/2026"
+          "updated": "02/01/2027"
         },
         {
           "name": "Ruột đỏ tại vườn · Long An cũ",
@@ -979,7 +995,7 @@
           "source_id": "bgns_dragon",
           "source_name": "Bảng Giá Nông Sản (Tại vườn)",
           "source_url": "https://banggianongsan.com/gia-thanh-long/",
-          "updated": "30/12/2026"
+          "updated": "02/01/2027"
         },
         {
           "name": "Ruột trắng tại vườn · Long An cũ",
@@ -992,7 +1008,7 @@
           "source_id": "bgns_dragon",
           "source_name": "Bảng Giá Nông Sản (Tại vườn)",
           "source_url": "https://banggianongsan.com/gia-thanh-long/",
-          "updated": "30/12/2026"
+          "updated": "02/01/2027"
         },
         {
           "name": "Ruột đỏ tại vườn · Tiền Giang cũ",
@@ -1005,7 +1021,7 @@
           "source_id": "bgns_dragon",
           "source_name": "Bảng Giá Nông Sản (Tại vườn)",
           "source_url": "https://banggianongsan.com/gia-thanh-long/",
-          "updated": "30/12/2026"
+          "updated": "02/01/2027"
         },
         {
           "name": "Ruột trắng tại vườn · Tiền Giang cũ",
@@ -1018,7 +1034,7 @@
           "source_id": "bgns_dragon",
           "source_name": "Bảng Giá Nông Sản (Tại vườn)",
           "source_url": "https://banggianongsan.com/gia-thanh-long/",
-          "updated": "30/12/2026"
+          "updated": "02/01/2027"
         },
         {
           "name": "Ruột đỏ tại vườn · Bình Thuận cũ",
@@ -1031,7 +1047,7 @@
           "source_id": "bgns_dragon",
           "source_name": "Bảng Giá Nông Sản (Tại vườn)",
           "source_url": "https://banggianongsan.com/gia-thanh-long/",
-          "updated": "30/12/2026"
+          "updated": "02/01/2027"
         },
         {
           "name": "Ruột trắng tại vườn · Bình Thuận cũ",
@@ -1044,7 +1060,7 @@
           "source_id": "bgns_dragon",
           "source_name": "Bảng Giá Nông Sản (Tại vườn)",
           "source_url": "https://banggianongsan.com/gia-thanh-long/",
-          "updated": "30/12/2026"
+          "updated": "02/01/2027"
         }
       ]
     },
@@ -1061,18 +1077,18 @@
           "source_id": "vietnga_rice",
           "source_name": "VietNga (Tại ruộng)",
           "source_url": "https://vietnga.vn/gia-lua-gao-hom-nay/",
-          "updated": "30/12/2026"
+          "updated": "31/12/2026"
         },
         {
           "name": "Lúa tươi OM (tại ruộng)",
           "group": "Lúa tươi tại ruộng",
           "price_text": "6.700 – 6.900",
           "unit": "đ/kg",
-          "change": "Long An (Tây Ninh mới), An Giang cũ",
+          "change": "Đồng Tháp, Long An (Tây Ninh mới), An Gian…",
           "source_id": "vietnga_rice",
           "source_name": "VietNga (Tại ruộng)",
           "source_url": "https://vietnga.vn/gia-lua-gao-hom-nay/",
-          "updated": "30/12/2026"
+          "updated": "31/12/2026"
         },
         {
           "name": "Lúa tươi Nếp (tại ruộng)",
@@ -1083,40 +1099,29 @@
           "source_id": "vietnga_rice",
           "source_name": "VietNga (Tại ruộng)",
           "source_url": "https://vietnga.vn/gia-lua-gao-hom-nay/",
-          "updated": "30/12/2026"
+          "updated": "31/12/2026"
         },
         {
-          "name": "Lúa tươi OM18/Đài Thơm 8Kiên Giang (An Giang mới) (tại ruộng)",
+          "name": "Lúa tươi ST24/25 (thường)Kiên Giang (An Giang mới) (tại ruộng)",
           "group": "Lúa tươi tại ruộng",
-          "price_text": "7.000 – 7.150",
+          "price_text": "8.100 – 8.300",
           "unit": "đ/kg",
           "change": "Kiên Giang (An Giang mới)",
           "source_id": "vietnga_rice",
           "source_name": "VietNga (Tại ruộng)",
           "source_url": "https://vietnga.vn/gia-lua-gao-hom-nay/",
-          "updated": "30/12/2026"
-        },
-        {
-          "name": "Lúa tươi ST25 tômBạc Liêu (Cà Mau mới) (tại ruộng)",
-          "group": "Lúa tươi tại ruộng",
-          "price_text": "8.300 – 8.500",
-          "unit": "đ/kg",
-          "change": "Bạc Liêu (Cà Mau mới)",
-          "source_id": "vietnga_rice",
-          "source_name": "VietNga (Tại ruộng)",
-          "source_url": "https://vietnga.vn/gia-lua-gao-hom-nay/",
-          "updated": "30/12/2026"
+          "updated": "31/12/2026"
         },
         {
           "name": "Lúa tươi ST25 tôm (lúa đẹp)Kiên Giang (An Giang mới) (tại ruộng)",
           "group": "Lúa tươi tại ruộng",
-          "price_text": "8.400 – 8.500",
+          "price_text": "8.300 – 8.500",
           "unit": "đ/kg",
           "change": "Kiên Giang (An Giang mới)",
           "source_id": "vietnga_rice",
           "source_name": "VietNga (Tại ruộng)",
           "source_url": "https://vietnga.vn/gia-lua-gao-hom-nay/",
-          "updated": "30/12/2026"
+          "updated": "31/12/2026"
         },
         {
           "name": "OM18 · ĐBSCL",
@@ -1124,95 +1129,107 @@
           "price_text": "7.000 – 7.100",
           "unit": "đ/kg",
           "change": "",
-          "note": "Giá chào bán vững, giao dịch chậm, lượng còn ít",
+          "note": "Tùy định ngày, lúa kêu bán cắt 7–10 ngày nữa tại Tam Nông, Tháp Mười",
           "source_id": "vietnga_rice",
           "source_name": "VietNga (Tại ruộng)",
           "source_url": "https://vietnga.vn/gia-lua-gao-hom-nay/",
-          "updated": "30/12/2026"
-        },
-        {
-          "name": "OM18 (Đông Xuân sớm) · ĐBSCL",
-          "group": "Giao dịch lái tại ruộng",
-          "price_text": "7.000",
-          "unit": "đ/kg",
-          "change": "▲ +100",
-          "note": "Lúa 1–2 tuần nữa cắt, giao dịch khá chậm",
-          "source_id": "vietnga_rice",
-          "source_name": "VietNga (Tại ruộng)",
-          "source_url": "https://vietnga.vn/gia-lua-gao-hom-nay/",
-          "updated": "30/12/2026"
-        },
-        {
-          "name": "OM18 (Đông Xuân sớm, lúa non) · ĐBSCL",
-          "group": "Giao dịch lái tại ruộng",
-          "price_text": "6.500",
-          "unit": "đ/kg",
-          "change": "",
-          "note": "Lúa non 40–50 ngày, dự kiến qua Tết âm cắt, ít giao dịch",
-          "source_id": "vietnga_rice",
-          "source_name": "VietNga (Tại ruộng)",
-          "source_url": "https://vietnga.vn/gia-lua-gao-hom-nay/",
-          "updated": "30/12/2026"
-        },
-        {
-          "name": "Nếp Long An · ĐBSCL",
-          "group": "Giao dịch lái tại ruộng",
-          "price_text": "6.500 – 6.600",
-          "unit": "đ/kg",
-          "change": "▲ +50",
-          "note": "Giá nông dân chào bán, lượng có ít",
-          "source_id": "vietnga_rice",
-          "source_name": "VietNga (Tại ruộng)",
-          "source_url": "https://vietnga.vn/gia-lua-gao-hom-nay/",
-          "updated": "30/12/2026"
-        },
-        {
-          "name": "OM18 · ĐBSCL",
-          "group": "Giao dịch lái tại ruộng",
-          "price_text": "6.900 – 7.000",
-          "unit": "đ/kg",
-          "change": "▼ -100",
-          "note": "Giá chào bán giảm nhẹ, lượng còn ít, thương lái ít hỏi mua mới",
-          "source_id": "vietnga_rice",
-          "source_name": "VietNga (Tại ruộng)",
-          "source_url": "https://vietnga.vn/gia-lua-gao-hom-nay/",
-          "updated": "30/12/2026"
-        },
-        {
-          "name": "OM5451 · ĐBSCL",
-          "group": "Giao dịch lái tại ruộng",
-          "price_text": "6.700 – 6.800",
-          "unit": "đ/kg",
-          "change": "▼ -50",
-          "note": "Lượng có ít, rải rác, giao dịch rất chậm",
-          "source_id": "vietnga_rice",
-          "source_name": "VietNga (Tại ruộng)",
-          "source_url": "https://vietnga.vn/gia-lua-gao-hom-nay/",
-          "updated": "30/12/2026"
-        },
-        {
-          "name": "Nếp Long An · ĐBSCL",
-          "group": "Giao dịch lái tại ruộng",
-          "price_text": "6.500",
-          "unit": "đ/kg",
-          "change": "",
-          "note": "Giao dịch chậm, nguồn còn ít",
-          "source_id": "vietnga_rice",
-          "source_name": "VietNga (Tại ruộng)",
-          "source_url": "https://vietnga.vn/gia-lua-gao-hom-nay/",
-          "updated": "30/12/2026"
+          "updated": "31/12/2026"
         },
         {
           "name": "OM5451 · ĐBSCL",
           "group": "Giao dịch lái tại ruộng",
           "price_text": "6.800 – 6.900",
           "unit": "đ/kg",
-          "change": "▲ +100",
-          "note": "Nhu cầu mua rải rác, giá vững, cuối vụ ít lượng",
+          "change": "",
+          "note": "Nguồn ít, lúa 7–10 ngày nữa cắt tại Tam Nông, Tháp Mười",
           "source_id": "vietnga_rice",
           "source_name": "VietNga (Tại ruộng)",
           "source_url": "https://vietnga.vn/gia-lua-gao-hom-nay/",
-          "updated": "30/12/2026"
+          "updated": "31/12/2026"
+        },
+        {
+          "name": "OM18 (Đông Xuân sớm) · ĐBSCL",
+          "group": "Giao dịch lái tại ruộng",
+          "price_text": "7.000 – 7.100",
+          "unit": "đ/kg",
+          "change": "▲ +50",
+          "note": "Nhu cầu hỏi mua lai rai, mức độ mua còn chậm, đa số hỏi dò giá",
+          "source_id": "vietnga_rice",
+          "source_name": "VietNga (Tại ruộng)",
+          "source_url": "https://vietnga.vn/gia-lua-gao-hom-nay/",
+          "updated": "31/12/2026"
+        },
+        {
+          "name": "Đài Thơm 8 · ĐBSCL",
+          "group": "Giao dịch lái tại ruộng",
+          "price_text": "6.500 – 6.600",
+          "unit": "đ/kg",
+          "change": "",
+          "note": "Lúa ra Tết cắt, lõi mỏng. Nhu cầu có hỏi lai rai",
+          "source_id": "vietnga_rice",
+          "source_name": "VietNga (Tại ruộng)",
+          "source_url": "https://vietnga.vn/gia-lua-gao-hom-nay/",
+          "updated": "31/12/2026"
+        },
+        {
+          "name": "Nếp Long An · ĐBSCL",
+          "group": "Giao dịch lái tại ruộng",
+          "price_text": "6.400 – 6.500",
+          "unit": "đ/kg",
+          "change": "▼ -100",
+          "note": "Tùy ngày cắt 1–2 tuần nữa, tại Tháp Mười",
+          "source_id": "vietnga_rice",
+          "source_name": "VietNga (Tại ruộng)",
+          "source_url": "https://vietnga.vn/gia-lua-gao-hom-nay/",
+          "updated": "31/12/2026"
+        },
+        {
+          "name": "OM18 · ĐBSCL",
+          "group": "Giao dịch lái tại ruộng",
+          "price_text": "7.000 – 7.100",
+          "unit": "đ/kg",
+          "change": "▲ +100",
+          "note": "Giá chung OM18/Đài Thơm 8. Giá đã cọc, chờ cắt. Lúa 7–10 ngày nữa cắt tại Mộc Hóa, Tân Thạnh, Kiến Tường giá 6.900–7.000 đ/kg",
+          "source_id": "vietnga_rice",
+          "source_name": "VietNga (Tại ruộng)",
+          "source_url": "https://vietnga.vn/gia-lua-gao-hom-nay/",
+          "updated": "31/12/2026"
+        },
+        {
+          "name": "OM5451 · ĐBSCL",
+          "group": "Giao dịch lái tại ruộng",
+          "price_text": "6.700 – 6.800",
+          "unit": "đ/kg",
+          "change": "",
+          "note": "Lúa chuẩn bị cắt tại Mộc Hóa, Kiến Tường. Ít nguồn",
+          "source_id": "vietnga_rice",
+          "source_name": "VietNga (Tại ruộng)",
+          "source_url": "https://vietnga.vn/gia-lua-gao-hom-nay/",
+          "updated": "31/12/2026"
+        },
+        {
+          "name": "Nếp Long An · ĐBSCL",
+          "group": "Giao dịch lái tại ruộng",
+          "price_text": "6.500",
+          "unit": "đ/kg",
+          "change": "",
+          "note": "Lúa chuẩn bị cắt tại khu vực Tân Thạnh, Mộc Hóa",
+          "source_id": "vietnga_rice",
+          "source_name": "VietNga (Tại ruộng)",
+          "source_url": "https://vietnga.vn/gia-lua-gao-hom-nay/",
+          "updated": "31/12/2026"
+        },
+        {
+          "name": "OM5451 · ĐBSCL",
+          "group": "Giao dịch lái tại ruộng",
+          "price_text": "6.700 – 6.800",
+          "unit": "đ/kg",
+          "change": "▼ -100",
+          "note": "Lúa khoảng 1 tuần nữa cắt, nhu cầu mua chậm, lượng còn ít",
+          "source_id": "vietnga_rice",
+          "source_name": "VietNga (Tại ruộng)",
+          "source_url": "https://vietnga.vn/gia-lua-gao-hom-nay/",
+          "updated": "31/12/2026"
         },
         {
           "name": "OM18 · ĐBSCL",
@@ -1220,71 +1237,47 @@
           "price_text": "6.900 – 7.000",
           "unit": "đ/kg",
           "change": "",
-          "note": "Lúa tùy ngày cắt, giao dịch lai rai cầm chừng",
+          "note": "Lúa tùy ngày cắt, giao dịch lai rai cầm chừng, thương lái chậm mua, chủ yếu lấy lúa đã cọc",
           "source_id": "vietnga_rice",
           "source_name": "VietNga (Tại ruộng)",
           "source_url": "https://vietnga.vn/gia-lua-gao-hom-nay/",
-          "updated": "30/12/2026"
+          "updated": "31/12/2026"
         },
         {
           "name": "OM18 · ĐBSCL",
           "group": "Giao dịch lái tại ruộng",
-          "price_text": "7.000",
+          "price_text": "6.900 – 7.000",
           "unit": "đ/kg",
-          "change": "",
-          "note": "Đồng Kiên Lương, lúa cắt ngay, lượng còn ít, giá bình",
+          "change": "▼ -50",
+          "note": "Lúa cắt ngay và khoảng 7 ngày nữa cắt, thương lái mua cầm chừng. Một số diện tích đồng biển đẹp nông dân chào cao hơn, quanh 7.000–7.100 đ/kg",
           "source_id": "vietnga_rice",
           "source_name": "VietNga (Tại ruộng)",
           "source_url": "https://vietnga.vn/gia-lua-gao-hom-nay/",
-          "updated": "30/12/2026"
+          "updated": "31/12/2026"
         },
         {
-          "name": "OM18/Đài Thơm 8 · ĐBSCL",
+          "name": "ST24/25 (thường) · ĐBSCL",
           "group": "Giao dịch lái tại ruộng",
-          "price_text": "7.000 – 7.150",
+          "price_text": "8.100 – 8.300",
           "unit": "đ/kg",
           "change": "",
-          "note": "Đồng Giang Thành, lúa đẹp, thu hồi cao",
+          "note": "Lúa cắt ngay, lúa đồng thường, thu hồi rớt tỷ lệ, giao dịch ít",
           "source_id": "vietnga_rice",
           "source_name": "VietNga (Tại ruộng)",
           "source_url": "https://vietnga.vn/gia-lua-gao-hom-nay/",
-          "updated": "30/12/2026"
+          "updated": "31/12/2026"
         },
         {
           "name": "ST25 tôm (lúa đẹp) · ĐBSCL",
           "group": "Giao dịch lái tại ruộng",
-          "price_text": "8.400 – 8.500",
-          "unit": "đ/kg",
-          "change": "▲ +50",
-          "note": "Giá chung ST24/25 (đẹp). Lúa tôm đồng An Biên, lúa cắt ngay, giao dịch chậm",
-          "source_id": "vietnga_rice",
-          "source_name": "VietNga (Tại ruộng)",
-          "source_url": "https://vietnga.vn/gia-lua-gao-hom-nay/",
-          "updated": "30/12/2026"
-        },
-        {
-          "name": "OM18 · ĐBSCL",
-          "group": "Giao dịch lái tại ruộng",
-          "price_text": "6.900 – 7.000",
-          "unit": "đ/kg",
-          "change": "",
-          "note": "Giao dịch chậm, lúa cắt liền. Lúa khoảng 1 tuần nữa cắt ít người mua",
-          "source_id": "vietnga_rice",
-          "source_name": "VietNga (Tại ruộng)",
-          "source_url": "https://vietnga.vn/gia-lua-gao-hom-nay/",
-          "updated": "30/12/2026"
-        },
-        {
-          "name": "ST25 tôm · ĐBSCL",
-          "group": "Giao dịch lái tại ruộng",
           "price_text": "8.300 – 8.500",
           "unit": "đ/kg",
-          "change": "",
-          "note": "Giá chung ST24/25 (vuông tôm). Đồng vuông tôm, ít giao dịch, bạn hàng lấy lúa cọc",
+          "change": "▼ -50",
+          "note": "Giá chung ST24/25 (tôm). Lúa cắt ngay, lúa tôm đồng Vĩnh Thuận, An Biên, giao dịch ít",
           "source_id": "vietnga_rice",
           "source_name": "VietNga (Tại ruộng)",
           "source_url": "https://vietnga.vn/gia-lua-gao-hom-nay/",
-          "updated": "30/12/2026"
+          "updated": "31/12/2026"
         },
         {
           "name": "Nguyên liệu IR 504",
@@ -1294,41 +1287,41 @@
           "change": "",
           "source_id": "vnb_rice",
           "source_name": "Sở NN&MT An Giang (qua VietnamBiz)",
-          "source_url": "https://vietnambiz.vn/gia-lua-gao-hom-nay-3012-van-trong-xu-huong-giam-20261230141610400.htm",
-          "updated": "30/12/2026"
+          "source_url": "https://vietnambiz.vn/gia-lua-gao-hom-nay-11-gia-gao-the-gioi-bien-dong-trai-chieu-giao-dich-tram-lang-trong-ky-nghi-le-202711153510554.htm",
+          "updated": "1/1/2027"
         },
         {
           "name": "Nguyên liệu OM 5451",
           "group": "Gạo nguyên liệu",
           "price_text": "9.700 – 9.800",
           "unit": "đ/kg",
-          "change": "-200",
+          "change": "",
           "source_id": "vnb_rice",
           "source_name": "Sở NN&MT An Giang (qua VietnamBiz)",
-          "source_url": "https://vietnambiz.vn/gia-lua-gao-hom-nay-3012-van-trong-xu-huong-giam-20261230141610400.htm",
-          "updated": "30/12/2026"
+          "source_url": "https://vietnambiz.vn/gia-lua-gao-hom-nay-11-gia-gao-the-gioi-bien-dong-trai-chieu-giao-dich-tram-lang-trong-ky-nghi-le-202711153510554.htm",
+          "updated": "1/1/2027"
         },
         {
           "name": "Tấm thơm",
           "group": "Phụ phẩm",
           "price_text": "9.700 – 9.800",
           "unit": "đ/kg",
-          "change": "-200",
+          "change": "",
           "source_id": "vnb_rice",
           "source_name": "Sở NN&MT An Giang (qua VietnamBiz)",
-          "source_url": "https://vietnambiz.vn/gia-lua-gao-hom-nay-3012-van-trong-xu-huong-giam-20261230141610400.htm",
-          "updated": "30/12/2026"
+          "source_url": "https://vietnambiz.vn/gia-lua-gao-hom-nay-11-gia-gao-the-gioi-bien-dong-trai-chieu-giao-dich-tram-lang-trong-ky-nghi-le-202711153510554.htm",
+          "updated": "1/1/2027"
         },
         {
           "name": "Cám",
           "group": "Phụ phẩm",
           "price_text": "8.050 – 8.250",
           "unit": "đ/kg",
-          "change": "-100",
+          "change": "",
           "source_id": "vnb_rice",
           "source_name": "Sở NN&MT An Giang (qua VietnamBiz)",
-          "source_url": "https://vietnambiz.vn/gia-lua-gao-hom-nay-3012-van-trong-xu-huong-giam-20261230141610400.htm",
-          "updated": "30/12/2026"
+          "source_url": "https://vietnambiz.vn/gia-lua-gao-hom-nay-11-gia-gao-the-gioi-bien-dong-trai-chieu-giao-dich-tram-lang-trong-ky-nghi-le-202711153510554.htm",
+          "updated": "1/1/2027"
         },
         {
           "name": "Lúa tươi ST24",
@@ -1338,8 +1331,8 @@
           "change": "",
           "source_id": "vnb_rice",
           "source_name": "Sở NN&MT An Giang (qua VietnamBiz)",
-          "source_url": "https://vietnambiz.vn/gia-lua-gao-hom-nay-3012-van-trong-xu-huong-giam-20261230141610400.htm",
-          "updated": "30/12/2026"
+          "source_url": "https://vietnambiz.vn/gia-lua-gao-hom-nay-11-gia-gao-the-gioi-bien-dong-trai-chieu-giao-dich-tram-lang-trong-ky-nghi-le-202711153510554.htm",
+          "updated": "1/1/2027"
         },
         {
           "name": "DS1",
@@ -1349,8 +1342,8 @@
           "change": "",
           "source_id": "vnb_rice",
           "source_name": "Sở NN&MT An Giang (qua VietnamBiz)",
-          "source_url": "https://vietnambiz.vn/gia-lua-gao-hom-nay-3012-van-trong-xu-huong-giam-20261230141610400.htm",
-          "updated": "30/12/2026"
+          "source_url": "https://vietnambiz.vn/gia-lua-gao-hom-nay-11-gia-gao-the-gioi-bien-dong-trai-chieu-giao-dich-tram-lang-trong-ky-nghi-le-202711153510554.htm",
+          "updated": "1/1/2027"
         },
         {
           "name": "Lúa tươi Đài Thơm 8",
@@ -1360,8 +1353,8 @@
           "change": "",
           "source_id": "vnb_rice",
           "source_name": "Sở NN&MT An Giang (qua VietnamBiz)",
-          "source_url": "https://vietnambiz.vn/gia-lua-gao-hom-nay-3012-van-trong-xu-huong-giam-20261230141610400.htm",
-          "updated": "30/12/2026"
+          "source_url": "https://vietnambiz.vn/gia-lua-gao-hom-nay-11-gia-gao-the-gioi-bien-dong-trai-chieu-giao-dich-tram-lang-trong-ky-nghi-le-202711153510554.htm",
+          "updated": "1/1/2027"
         },
         {
           "name": "Lúa tươi OM 18",
@@ -1371,8 +1364,8 @@
           "change": "",
           "source_id": "vnb_rice",
           "source_name": "Sở NN&MT An Giang (qua VietnamBiz)",
-          "source_url": "https://vietnambiz.vn/gia-lua-gao-hom-nay-3012-van-trong-xu-huong-giam-20261230141610400.htm",
-          "updated": "30/12/2026"
+          "source_url": "https://vietnambiz.vn/gia-lua-gao-hom-nay-11-gia-gao-the-gioi-bien-dong-trai-chieu-giao-dich-tram-lang-trong-ky-nghi-le-202711153510554.htm",
+          "updated": "1/1/2027"
         },
         {
           "name": "Lúa tươi IR 504",
@@ -1382,8 +1375,8 @@
           "change": "",
           "source_id": "vnb_rice",
           "source_name": "Sở NN&MT An Giang (qua VietnamBiz)",
-          "source_url": "https://vietnambiz.vn/gia-lua-gao-hom-nay-3012-van-trong-xu-huong-giam-20261230141610400.htm",
-          "updated": "30/12/2026"
+          "source_url": "https://vietnambiz.vn/gia-lua-gao-hom-nay-11-gia-gao-the-gioi-bien-dong-trai-chieu-giao-dich-tram-lang-trong-ky-nghi-le-202711153510554.htm",
+          "updated": "1/1/2027"
         },
         {
           "name": "Lúa tươi OM 5451",
@@ -1393,8 +1386,8 @@
           "change": "",
           "source_id": "vnb_rice",
           "source_name": "Sở NN&MT An Giang (qua VietnamBiz)",
-          "source_url": "https://vietnambiz.vn/gia-lua-gao-hom-nay-3012-van-trong-xu-huong-giam-20261230141610400.htm",
-          "updated": "30/12/2026"
+          "source_url": "https://vietnambiz.vn/gia-lua-gao-hom-nay-11-gia-gao-the-gioi-bien-dong-trai-chieu-giao-dich-tram-lang-trong-ky-nghi-le-202711153510554.htm",
+          "updated": "1/1/2027"
         },
         {
           "name": "Lúa tươi OM 34",
@@ -1404,52 +1397,19 @@
           "change": "",
           "source_id": "vnb_rice",
           "source_name": "Sở NN&MT An Giang (qua VietnamBiz)",
-          "source_url": "https://vietnambiz.vn/gia-lua-gao-hom-nay-3012-van-trong-xu-huong-giam-20261230141610400.htm",
-          "updated": "30/12/2026"
+          "source_url": "https://vietnambiz.vn/gia-lua-gao-hom-nay-11-gia-gao-the-gioi-bien-dong-trai-chieu-giao-dich-tram-lang-trong-ky-nghi-le-202711153510554.htm",
+          "updated": "1/1/2027"
         },
         {
-          "name": "Lúa tươi IR 50404",
+          "name": "Lúa tươi Đài Thơm 8 hiện được thu mua",
           "group": "Lúa tươi tại ruộng",
-          "price_text": "6.500 - 6.700",
+          "price_text": "7.500–7.600",
           "unit": "đ/kg",
           "change": "",
           "source_id": "vnb_rice",
           "source_name": "Sở NN&MT An Giang (qua VietnamBiz)",
-          "source_url": "https://vietnambiz.vn/gia-lua-gao-hom-nay-3012-van-trong-xu-huong-giam-20261230141610400.htm",
-          "updated": "30/12/2026"
-        },
-        {
-          "name": "Lúa tươi IR 5451",
-          "group": "Lúa tươi tại ruộng",
-          "price_text": "7.200 - 7.400",
-          "unit": "đ/kg",
-          "change": "",
-          "source_id": "vnb_rice",
-          "source_name": "Sở NN&MT An Giang (qua VietnamBiz)",
-          "source_url": "https://vietnambiz.vn/gia-lua-gao-hom-nay-3012-van-trong-xu-huong-giam-20261230141610400.htm",
-          "updated": "30/12/2026"
-        },
-        {
-          "name": "Lúa tươi DS1",
-          "group": "Lúa tươi tại ruộng",
-          "price_text": "7.400 - 7.500",
-          "unit": "đ/kg",
-          "change": "",
-          "source_id": "vnb_rice",
-          "source_name": "Sở NN&MT An Giang (qua VietnamBiz)",
-          "source_url": "https://vietnambiz.vn/gia-lua-gao-hom-nay-3012-van-trong-xu-huong-giam-20261230141610400.htm",
-          "updated": "30/12/2026"
-        },
-        {
-          "name": "Lúa tươi ST 24",
-          "group": "Lúa tươi tại ruộng",
-          "price_text": "7.500 - 8.000",
-          "unit": "đ/kg",
-          "change": "",
-          "source_id": "vnb_rice",
-          "source_name": "Sở NN&MT An Giang (qua VietnamBiz)",
-          "source_url": "https://vietnambiz.vn/gia-lua-gao-hom-nay-3012-van-trong-xu-huong-giam-20261230141610400.htm",
-          "updated": "30/12/2026"
+          "source_url": "https://vietnambiz.vn/gia-lua-gao-hom-nay-11-gia-gao-the-gioi-bien-dong-trai-chieu-giao-dich-tram-lang-trong-ky-nghi-le-202711153510554.htm",
+          "updated": "1/1/2027"
         },
         {
           "name": "Gạo XK Việt Nam · Gạo thơm 5% tấm",
@@ -1460,7 +1420,7 @@
           "source_id": "vfa_rice",
           "source_name": "Hiệp hội Lương thực VN (VFA)",
           "source_url": "https://vietfood.org.vn/",
-          "updated": "30/12/2026"
+          "updated": "02/01/2027"
         },
         {
           "name": "Gạo XK Việt Nam · Jasmine",
@@ -1471,7 +1431,7 @@
           "source_id": "vfa_rice",
           "source_name": "Hiệp hội Lương thực VN (VFA)",
           "source_url": "https://vietfood.org.vn/",
-          "updated": "30/12/2026"
+          "updated": "02/01/2027"
         },
         {
           "name": "Gạo XK Việt Nam · 100% tấm",
@@ -1482,62 +1442,62 @@
           "source_id": "vfa_rice",
           "source_name": "Hiệp hội Lương thực VN (VFA)",
           "source_url": "https://vietfood.org.vn/",
-          "updated": "30/12/2026"
+          "updated": "02/01/2027"
         },
         {
           "name": "Lúa OM 18 (đ/kg)",
           "group": "Lúa gạo ĐBSCL",
           "price_text": "7.400 ~ 7.500",
           "unit": "đ/kg",
-          "change": "▼ -200 ~ -300 đ",
+          "change": "➖ Không đổi",
           "source_id": "bgns_rice",
           "source_name": "Bảng Giá Nông Sản",
           "source_url": "https://banggianongsan.com/gia-lua-gao/",
-          "updated": "30/12/2026"
+          "updated": "02/01/2027"
         },
         {
           "name": "Lúa Đài Thơm 8 (đ/kg)",
           "group": "Lúa gạo ĐBSCL",
           "price_text": "7.500 ~ 7.600",
           "unit": "đ/kg",
-          "change": "▼ -100 ~ -200 đ",
+          "change": "➖ Không đổi",
           "source_id": "bgns_rice",
           "source_name": "Bảng Giá Nông Sản",
           "source_url": "https://banggianongsan.com/gia-lua-gao/",
-          "updated": "30/12/2026"
+          "updated": "02/01/2027"
         },
         {
           "name": "Lúa IR 50404 (đ/kg)",
           "group": "Lúa gạo ĐBSCL",
           "price_text": "6.500 ~ 6.700",
           "unit": "đ/kg",
-          "change": "▼ -200 ~ -200 đ",
+          "change": "➖ Không đổi",
           "source_id": "bgns_rice",
           "source_name": "Bảng Giá Nông Sản",
           "source_url": "https://banggianongsan.com/gia-lua-gao/",
-          "updated": "30/12/2026"
+          "updated": "02/01/2027"
         },
         {
           "name": "Lúa OM 5451 (đ/kg)",
           "group": "Lúa gạo ĐBSCL",
           "price_text": "7.200 ~ 7.400",
           "unit": "đ/kg",
-          "change": "▼ -200 ~ -300 đ",
+          "change": "➖ Không đổi",
           "source_id": "bgns_rice",
           "source_name": "Bảng Giá Nông Sản",
           "source_url": "https://banggianongsan.com/gia-lua-gao/",
-          "updated": "30/12/2026"
+          "updated": "02/01/2027"
         },
         {
           "name": "Lúa OM 34 (đ/kg)",
           "group": "Lúa gạo ĐBSCL",
           "price_text": "6.600 ~ 6.800",
           "unit": "đ/kg",
-          "change": "▼ -200 ~ -300 đ",
+          "change": "➖ Không đổi",
           "source_id": "bgns_rice",
           "source_name": "Bảng Giá Nông Sản",
           "source_url": "https://banggianongsan.com/gia-lua-gao/",
-          "updated": "30/12/2026"
+          "updated": "02/01/2027"
         },
         {
           "name": "Lúa Nàng Nhen (khô) (đ/kg)",
@@ -1548,18 +1508,18 @@
           "source_id": "bgns_rice",
           "source_name": "Bảng Giá Nông Sản",
           "source_url": "https://banggianongsan.com/gia-lua-gao/",
-          "updated": "30/12/2026"
+          "updated": "02/01/2027"
         },
         {
           "name": "Lúa tươi DS1 (đ/kg)",
           "group": "Lúa gạo ĐBSCL",
           "price_text": "7.400 ~ 7.500",
           "unit": "đ/kg",
-          "change": "▼ -200 ~ -300 đ",
+          "change": "➖ Không đổi",
           "source_id": "bgns_rice",
           "source_name": "Bảng Giá Nông Sản",
           "source_url": "https://banggianongsan.com/gia-lua-gao/",
-          "updated": "30/12/2026"
+          "updated": "02/01/2027"
         },
         {
           "name": "Lúa tươi IR 504 (đ/kg)",
@@ -1570,7 +1530,7 @@
           "source_id": "bgns_rice",
           "source_name": "Bảng Giá Nông Sản",
           "source_url": "https://banggianongsan.com/gia-lua-gao/",
-          "updated": "30/12/2026"
+          "updated": "02/01/2027"
         },
         {
           "name": "Lúa OM 380 (đ/kg)",
@@ -1581,7 +1541,7 @@
           "source_id": "bgns_rice",
           "source_name": "Bảng Giá Nông Sản",
           "source_url": "https://banggianongsan.com/gia-lua-gao/",
-          "updated": "30/12/2026"
+          "updated": "02/01/2027"
         },
         {
           "name": "Lúa OM 4218 (đ/kg)",
@@ -1592,7 +1552,7 @@
           "source_id": "bgns_rice",
           "source_name": "Bảng Giá Nông Sản",
           "source_url": "https://banggianongsan.com/gia-lua-gao/",
-          "updated": "30/12/2026"
+          "updated": "02/01/2027"
         },
         {
           "name": "Lúa Nàng Hoa 9 (đ/kg)",
@@ -1603,7 +1563,7 @@
           "source_id": "bgns_rice",
           "source_name": "Bảng Giá Nông Sản",
           "source_url": "https://banggianongsan.com/gia-lua-gao/",
-          "updated": "30/12/2026"
+          "updated": "02/01/2027"
         },
         {
           "name": "Lúa OM 504 (đ/kg)",
@@ -1614,7 +1574,7 @@
           "source_id": "bgns_rice",
           "source_name": "Bảng Giá Nông Sản",
           "source_url": "https://banggianongsan.com/gia-lua-gao/",
-          "updated": "30/12/2026"
+          "updated": "02/01/2027"
         },
         {
           "name": "Lúa Jasmine (đ/kg)",
@@ -1625,7 +1585,7 @@
           "source_id": "bgns_rice",
           "source_name": "Bảng Giá Nông Sản",
           "source_url": "https://banggianongsan.com/gia-lua-gao/",
-          "updated": "30/12/2026"
+          "updated": "02/01/2027"
         },
         {
           "name": "Lúa Nhật (đ/kg)",
@@ -1636,7 +1596,7 @@
           "source_id": "bgns_rice",
           "source_name": "Bảng Giá Nông Sản",
           "source_url": "https://banggianongsan.com/gia-lua-gao/",
-          "updated": "30/12/2026"
+          "updated": "02/01/2027"
         },
         {
           "name": "Lúa ST24 ~ ST25 thường (đ/kg)",
@@ -1647,18 +1607,18 @@
           "source_id": "bgns_rice",
           "source_name": "Bảng Giá Nông Sản",
           "source_url": "https://banggianongsan.com/gia-lua-gao/",
-          "updated": "30/12/2026"
+          "updated": "02/01/2027"
         },
         {
           "name": "Lúa tươi ST24 (đ/kg)",
           "group": "Lúa gạo ĐBSCL",
           "price_text": "7.500 ~ 8.000",
           "unit": "đ/kg",
-          "change": "▼ -1.300 ~ -1.000 đ",
+          "change": "➖ Không đổi",
           "source_id": "bgns_rice",
           "source_name": "Bảng Giá Nông Sản",
           "source_url": "https://banggianongsan.com/gia-lua-gao/",
-          "updated": "30/12/2026"
+          "updated": "02/01/2027"
         },
         {
           "name": "Lúa RVT (đ/kg)",
@@ -1669,7 +1629,7 @@
           "source_id": "bgns_rice",
           "source_name": "Bảng Giá Nông Sản",
           "source_url": "https://banggianongsan.com/gia-lua-gao/",
-          "updated": "30/12/2026"
+          "updated": "02/01/2027"
         },
         {
           "name": "Lúa Japonica (đ/kg)",
@@ -1680,7 +1640,7 @@
           "source_id": "bgns_rice",
           "source_name": "Bảng Giá Nông Sản",
           "source_url": "https://banggianongsan.com/gia-lua-gao/",
-          "updated": "30/12/2026"
+          "updated": "02/01/2027"
         },
         {
           "name": "Lúa Hàm Châu 105 (đ/kg)",
@@ -1691,7 +1651,7 @@
           "source_id": "bgns_rice",
           "source_name": "Bảng Giá Nông Sản",
           "source_url": "https://banggianongsan.com/gia-lua-gao/",
-          "updated": "30/12/2026"
+          "updated": "02/01/2027"
         },
         {
           "name": "Gạo NL CL 555 (đ/kg)",
@@ -1702,18 +1662,18 @@
           "source_id": "bgns_rice",
           "source_name": "Bảng Giá Nông Sản",
           "source_url": "https://banggianongsan.com/gia-lua-gao/",
-          "updated": "30/12/2026"
+          "updated": "02/01/2027"
         },
         {
           "name": "Gạo NL OM 5451 (đ/kg)",
           "group": "Lúa gạo ĐBSCL",
-          "price_text": "10.000 ~ 10.100",
+          "price_text": "9.700 ~ 9.800",
           "unit": "đ/kg",
           "change": "➖ Không đổi",
           "source_id": "bgns_rice",
           "source_name": "Bảng Giá Nông Sản",
           "source_url": "https://banggianongsan.com/gia-lua-gao/",
-          "updated": "30/12/2026"
+          "updated": "02/01/2027"
         },
         {
           "name": "Gạo NL OM 380 (đ/kg)",
@@ -1724,7 +1684,7 @@
           "source_id": "bgns_rice",
           "source_name": "Bảng Giá Nông Sản",
           "source_url": "https://banggianongsan.com/gia-lua-gao/",
-          "updated": "30/12/2026"
+          "updated": "02/01/2027"
         },
         {
           "name": "Gạo NL IR 504 (đ/kg)",
@@ -1735,7 +1695,7 @@
           "source_id": "bgns_rice",
           "source_name": "Bảng Giá Nông Sản",
           "source_url": "https://banggianongsan.com/gia-lua-gao/",
-          "updated": "30/12/2026"
+          "updated": "02/01/2027"
         },
         {
           "name": "Gạo NL OM 18 (đ/kg)",
@@ -1746,7 +1706,7 @@
           "source_id": "bgns_rice",
           "source_name": "Bảng Giá Nông Sản",
           "source_url": "https://banggianongsan.com/gia-lua-gao/",
-          "updated": "30/12/2026"
+          "updated": "02/01/2027"
         },
         {
           "name": "Gạo NL Sóc Thơm (đ/kg)",
@@ -1757,7 +1717,7 @@
           "source_id": "bgns_rice",
           "source_name": "Bảng Giá Nông Sản",
           "source_url": "https://banggianongsan.com/gia-lua-gao/",
-          "updated": "30/12/2026"
+          "updated": "02/01/2027"
         },
         {
           "name": "Gạo NL Đài Thơm 8 (đ/kg)",
@@ -1768,7 +1728,7 @@
           "source_id": "bgns_rice",
           "source_name": "Bảng Giá Nông Sản",
           "source_url": "https://banggianongsan.com/gia-lua-gao/",
-          "updated": "30/12/2026"
+          "updated": "02/01/2027"
         },
         {
           "name": "Gạo IR 50404 (đ/kg)",
@@ -1779,7 +1739,7 @@
           "source_id": "bgns_rice",
           "source_name": "Bảng Giá Nông Sản",
           "source_url": "https://banggianongsan.com/gia-lua-gao/",
-          "updated": "30/12/2026"
+          "updated": "02/01/2027"
         },
         {
           "name": "Gạo Nàng Nhen (đ/kg)",
@@ -1790,7 +1750,7 @@
           "source_id": "bgns_rice",
           "source_name": "Bảng Giá Nông Sản",
           "source_url": "https://banggianongsan.com/gia-lua-gao/",
-          "updated": "30/12/2026"
+          "updated": "02/01/2027"
         },
         {
           "name": "Gạo Sóc Thơm (đ/kg)",
@@ -1801,7 +1761,7 @@
           "source_id": "bgns_rice",
           "source_name": "Bảng Giá Nông Sản",
           "source_url": "https://banggianongsan.com/gia-lua-gao/",
-          "updated": "30/12/2026"
+          "updated": "02/01/2027"
         },
         {
           "name": "Gạo Thơm (đ/kg)",
@@ -1812,7 +1772,7 @@
           "source_id": "bgns_rice",
           "source_name": "Bảng Giá Nông Sản",
           "source_url": "https://banggianongsan.com/gia-lua-gao/",
-          "updated": "30/12/2026"
+          "updated": "02/01/2027"
         },
         {
           "name": "Gạo Thơm Jasmine (đ/kg)",
@@ -1823,7 +1783,7 @@
           "source_id": "bgns_rice",
           "source_name": "Bảng Giá Nông Sản",
           "source_url": "https://banggianongsan.com/gia-lua-gao/",
-          "updated": "30/12/2026"
+          "updated": "02/01/2027"
         },
         {
           "name": "Gạo Nàng Hoa (đ/kg)",
@@ -1834,7 +1794,7 @@
           "source_id": "bgns_rice",
           "source_name": "Bảng Giá Nông Sản",
           "source_url": "https://banggianongsan.com/gia-lua-gao/",
-          "updated": "30/12/2026"
+          "updated": "02/01/2027"
         },
         {
           "name": "Gạo Tẻ Thường (đ/kg)",
@@ -1845,7 +1805,7 @@
           "source_id": "bgns_rice",
           "source_name": "Bảng Giá Nông Sản",
           "source_url": "https://banggianongsan.com/gia-lua-gao/",
-          "updated": "30/12/2026"
+          "updated": "02/01/2027"
         },
         {
           "name": "Gạo Thơm Thái Hạt Dài (đ/kg)",
@@ -1856,7 +1816,7 @@
           "source_id": "bgns_rice",
           "source_name": "Bảng Giá Nông Sản",
           "source_url": "https://banggianongsan.com/gia-lua-gao/",
-          "updated": "30/12/2026"
+          "updated": "02/01/2027"
         },
         {
           "name": "Gạo Hương Lài (đ/kg)",
@@ -1867,7 +1827,7 @@
           "source_id": "bgns_rice",
           "source_name": "Bảng Giá Nông Sản",
           "source_url": "https://banggianongsan.com/gia-lua-gao/",
-          "updated": "30/12/2026"
+          "updated": "02/01/2027"
         },
         {
           "name": "Gạo Đài Thơm (đ/kg)",
@@ -1878,7 +1838,7 @@
           "source_id": "bgns_rice",
           "source_name": "Bảng Giá Nông Sản",
           "source_url": "https://banggianongsan.com/gia-lua-gao/",
-          "updated": "30/12/2026"
+          "updated": "02/01/2027"
         },
         {
           "name": "Gạo Sóc Thường (đ/kg)",
@@ -1889,7 +1849,7 @@
           "source_id": "bgns_rice",
           "source_name": "Bảng Giá Nông Sản",
           "source_url": "https://banggianongsan.com/gia-lua-gao/",
-          "updated": "30/12/2026"
+          "updated": "02/01/2027"
         },
         {
           "name": "Gạo Sóc Dẻo (đ/kg)",
@@ -1900,7 +1860,7 @@
           "source_id": "bgns_rice",
           "source_name": "Bảng Giá Nông Sản",
           "source_url": "https://banggianongsan.com/gia-lua-gao/",
-          "updated": "30/12/2026"
+          "updated": "02/01/2027"
         },
         {
           "name": "Gạo Trắng (đ/kg)",
@@ -1911,7 +1871,7 @@
           "source_id": "bgns_rice",
           "source_name": "Bảng Giá Nông Sản",
           "source_url": "https://banggianongsan.com/gia-lua-gao/",
-          "updated": "30/12/2026"
+          "updated": "02/01/2027"
         },
         {
           "name": "Gạo Thường (đ/kg)",
@@ -1922,7 +1882,7 @@
           "source_id": "bgns_rice",
           "source_name": "Bảng Giá Nông Sản",
           "source_url": "https://banggianongsan.com/gia-lua-gao/",
-          "updated": "30/12/2026"
+          "updated": "02/01/2027"
         },
         {
           "name": "Gạo Thơm Đài Loan (đ/kg)",
@@ -1933,7 +1893,7 @@
           "source_id": "bgns_rice",
           "source_name": "Bảng Giá Nông Sản",
           "source_url": "https://banggianongsan.com/gia-lua-gao/",
-          "updated": "30/12/2026"
+          "updated": "02/01/2027"
         },
         {
           "name": "Gạo Nhật (đ/kg)",
@@ -1944,7 +1904,7 @@
           "source_id": "bgns_rice",
           "source_name": "Bảng Giá Nông Sản",
           "source_url": "https://banggianongsan.com/gia-lua-gao/",
-          "updated": "30/12/2026"
+          "updated": "02/01/2027"
         },
         {
           "name": "Gạo Sóc Thái (đ/kg)",
@@ -1955,7 +1915,7 @@
           "source_id": "bgns_rice",
           "source_name": "Bảng Giá Nông Sản",
           "source_url": "https://banggianongsan.com/gia-lua-gao/",
-          "updated": "30/12/2026"
+          "updated": "02/01/2027"
         },
         {
           "name": "Gạo OM 18 (đ/kg)",
@@ -1966,7 +1926,7 @@
           "source_id": "bgns_rice",
           "source_name": "Bảng Giá Nông Sản",
           "source_url": "https://banggianongsan.com/gia-lua-gao/",
-          "updated": "30/12/2026"
+          "updated": "02/01/2027"
         },
         {
           "name": "TP OM 5451 (đã sortex) (đ/kg)",
@@ -1977,29 +1937,29 @@
           "source_id": "bgns_rice",
           "source_name": "Bảng Giá Nông Sản",
           "source_url": "https://banggianongsan.com/gia-lua-gao/",
-          "updated": "30/12/2026"
+          "updated": "02/01/2027"
         },
         {
           "name": "Tấm thơm (đ/kg)",
           "group": "Lúa gạo ĐBSCL",
-          "price_text": "9.700 ~ 10.000",
+          "price_text": "9.700 ~ 9.800",
           "unit": "đ/kg",
           "change": "➖ Không đổi",
           "source_id": "bgns_rice",
           "source_name": "Bảng Giá Nông Sản",
           "source_url": "https://banggianongsan.com/gia-lua-gao/",
-          "updated": "30/12/2026"
+          "updated": "02/01/2027"
         },
         {
           "name": "Cám (đ/kg)",
           "group": "Lúa gạo ĐBSCL",
-          "price_text": "8.250 ~ 8.350",
+          "price_text": "8.050 ~ 8.250",
           "unit": "đ/kg",
           "change": "➖ Không đổi",
           "source_id": "bgns_rice",
           "source_name": "Bảng Giá Nông Sản",
           "source_url": "https://banggianongsan.com/gia-lua-gao/",
-          "updated": "30/12/2026"
+          "updated": "02/01/2027"
         },
         {
           "name": "Nếp IR 4625 (khô) (đ/kg)",
@@ -2010,7 +1970,7 @@
           "source_id": "bgns_rice",
           "source_name": "Bảng Giá Nông Sản",
           "source_url": "https://banggianongsan.com/gia-lua-gao/",
-          "updated": "30/12/2026"
+          "updated": "02/01/2027"
         },
         {
           "name": "Nếp IR 5625 tươi (đ/kg)",
@@ -2021,7 +1981,7 @@
           "source_id": "bgns_rice",
           "source_name": "Bảng Giá Nông Sản",
           "source_url": "https://banggianongsan.com/gia-lua-gao/",
-          "updated": "30/12/2026"
+          "updated": "02/01/2027"
         },
         {
           "name": "Nếp IR 4625 (tươi) (đ/kg)",
@@ -2032,7 +1992,7 @@
           "source_id": "bgns_rice",
           "source_name": "Bảng Giá Nông Sản",
           "source_url": "https://banggianongsan.com/gia-lua-gao/",
-          "updated": "30/12/2026"
+          "updated": "02/01/2027"
         },
         {
           "name": "Nếp 3 tháng (tươi) (đ/kg)",
@@ -2043,7 +2003,7 @@
           "source_id": "bgns_rice",
           "source_name": "Bảng Giá Nông Sản",
           "source_url": "https://banggianongsan.com/gia-lua-gao/",
-          "updated": "30/12/2026"
+          "updated": "02/01/2027"
         },
         {
           "name": "Nếp 3 tháng (khô) (đ/kg)",
@@ -2054,7 +2014,7 @@
           "source_id": "bgns_rice",
           "source_name": "Bảng Giá Nông Sản",
           "source_url": "https://banggianongsan.com/gia-lua-gao/",
-          "updated": "30/12/2026"
+          "updated": "02/01/2027"
         },
         {
           "name": "Nếp Long An (đ/kg)",
@@ -2065,7 +2025,7 @@
           "source_id": "bgns_rice",
           "source_name": "Bảng Giá Nông Sản",
           "source_url": "https://banggianongsan.com/gia-lua-gao/",
-          "updated": "30/12/2026"
+          "updated": "02/01/2027"
         }
       ]
     }
